@@ -19,3 +19,8 @@ index.html     # the gallery page; add each new work to WORKS
 | 003 | Tile Chorus | 2026-12-11 |
 | 004 | Lotus Pond | 2026-12-11 |
 | 005 | Contour Island | 2026-12-11 |
+| 006 | Night Market | 2026-12-11 |
+| 007 | Low-Poly Dawn | 2026-12-11 |
+| 008 | Voxel Isle | 2026-12-11 |
+| 009 | Bodhi | 2026-12-11 |
+| 010 | Harmonograph | 2026-12-11 |
