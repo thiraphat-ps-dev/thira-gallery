@@ -1,0 +1,10 @@
+{
+  "id": "054",
+  "slug": "054-clifford-smoke",
+  "title": "Clifford Smoke",
+  "titleTh": "ควันคลิฟฟอร์ด",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Strange attractor",
+  "notes": "A Clifford strange attractor iterated six million times; hits are binned on a grid and shaded by log density."
+}

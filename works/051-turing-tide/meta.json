@@ -1,0 +1,10 @@
+{
+  "id": "051",
+  "slug": "051-turing-tide",
+  "title": "Turing Tide",
+  "titleTh": "กระแสทัวริง",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Reaction–diffusion",
+  "notes": "Gray–Scott reaction–diffusion. The kill rate drifts left to right, so spots split into worms and worms into coral."
+}

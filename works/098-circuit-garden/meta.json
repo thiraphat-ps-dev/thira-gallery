@@ -1,0 +1,10 @@
+{
+  "id": "098",
+  "slug": "098-circuit-garden",
+  "title": "Circuit Garden",
+  "titleTh": "สวนวงจร",
+  "date": "2026-12-11",
+  "series": "Graphic design",
+  "style": "PCB layout",
+  "notes": "A printed circuit board for a device that does not exist: octilinear traces routed on a 10 px grid (no two traces share a cell or cross diagonally), ending in vias, around a QFP, SOICs and passives, under green solder mask with gold pads and white silkscreen."
+}

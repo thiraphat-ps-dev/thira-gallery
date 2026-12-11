@@ -1,0 +1,10 @@
+{
+  "id": "057",
+  "slug": "057-julia-strata",
+  "title": "Julia Strata",
+  "titleTh": "ชั้นหินจูเลีย",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Julia set",
+  "notes": "Escape-time Julia set for c = −0.7269 + 0.1889i. The smooth iteration count is cut into ping-pong colour bands like rock strata."
+}

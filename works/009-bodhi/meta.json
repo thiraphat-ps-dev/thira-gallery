@@ -1,0 +1,10 @@
+{
+  "id": "009",
+  "slug": "009-bodhi",
+  "title": "Bodhi",
+  "titleTh": "ต้นโพธิ์",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Recursive tree",
+  "notes": "A tree grown by recursion: every branch splits into two or three, shorter and thinner, bending a little, until the tips break into heart-shaped bodhi leaves. Someone sits in its shade at sunset."
+}

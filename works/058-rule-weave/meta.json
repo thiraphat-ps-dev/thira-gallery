@@ -1,0 +1,10 @@
+{
+  "id": "058",
+  "slug": "058-rule-weave",
+  "title": "Rule Weave",
+  "titleTh": "ผ้าทอจากกฎ",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Cellular automata",
+  "notes": "Six elementary cellular automata (rules 90, 30, 150, 110, 105, 73) stacked as bands of a woven cloth; band 1 grows from three seeds, later bands start from the last row above, re-spun with random threads."
+}

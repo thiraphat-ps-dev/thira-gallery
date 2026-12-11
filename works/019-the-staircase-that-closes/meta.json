@@ -1,0 +1,10 @@
+{
+  "id": "019",
+  "slug": "019-the-staircase-that-closes",
+  "title": "The Staircase That Closes",
+  "titleTh": "บันไดที่บรรจบ",
+  "date": "2026-12-11",
+  "series": "Geometry",
+  "style": "Impossible isometric",
+  "notes": "Impossible isometric figures: chains of cubes that step +x, +y, +z and land back where they began on screen. Cubes are painted back to front, then the first cubes are re-drawn, clipped to the last cube's outline, so the loop closes the impossible way."
+}

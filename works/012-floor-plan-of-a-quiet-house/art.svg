@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<title>Floor Plan of a Quiet House</title>
+<defs>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="8" height="8" fill="#e9dcc4"/><rect width="2" height="8" fill="#2b2a28"/>
+  </pattern>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <rect width="12" height="12" fill="#c46a44"/><circle cx="6" cy="6" r="2.2" fill="#efe7d6"/>
+  </pattern>
+  <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+    <rect width="10" height="10" fill="#56677a"/><rect y="0" width="10" height="1.6" fill="#e9dcc4" opacity="0.7"/>
+  </pattern>
+  <filter id="paper" x="0" y="0" width="1" height="1">
+    <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" seed="12" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.24  0 0 0 0 0.16  0 0 0 0.16 0"/>
+    <feComposite in2="SourceGraphic" operator="in"/>
+  </filter>
+</defs>
+<rect width="1200" height="800" fill="#f6f0e3"/>
+<path fill="#56677a" d="M63 63h354v204h-354ZM423 63h63v65h-63ZM423 236h174v101h-174ZM603 592h174v145h-174Z"/>
+<path fill="#e9dcc4" d="M63 273h114v204h-114ZM343 360h74v47h-74ZM63 644h40v93h-40ZM363 483h54v93h-54ZM333 582h84v48h-84ZM243 636h105v35h-105ZM852 177h79v32h-79ZM937 63h200v221h-200ZM603 405h63v119h-63ZM1005 592h132v145h-132Z"/>
+<path fill="#c46a44" d="M183 273h154v134h-154ZM63 483h174v93h-174ZM423 483h174v254h-174ZM667 63h57v134h-57ZM809 63h122v32h-122ZM809 101h122v70h-122Z"/>
+<path fill="url(#hatch)" d="M343 273h74v81h-74ZM423 134h63v38h-63ZM492 63h105v32h-105ZM109 644h68v93h-68ZM183 582h54v155h-54ZM354 636h63v101h-63Z"/>
+<path fill="#d8a443" d="M183 413h234v64h-234ZM243 582h84v48h-84ZM603 203h121v81h-121Z"/>
+<path fill="url(#lines)" d="M492 101h36v71h-36ZM730 63h73v221h-73ZM809 177h37v107h-37ZM672 405h105v181h-105Z"/>
+<path fill="#d9c3a0" d="M534 101h63v71h-63ZM243 483h114v93h-114ZM603 290h174v109h-174ZM783 290h354v296h-354Z"/>
+<path fill="#7b8455" d="M423 178h174v52h-174Z"/>
+<path fill="#efe7d6" d="M423 343h174v134h-174ZM103 582h74v56h-74ZM243 677h105v60h-105ZM783 592h216v145h-216Z"/>
+<path fill="url(#dots)" d="M63 582h34v56h-34ZM852 215h79v69h-79Z"/>
+<path fill="#2b2a28" d="M603 63h58v134h-58ZM603 530h63v56h-63Z"/>
+<g clip-path="none"><circle cx="240" cy="165" r="61.2" fill="#efe7d6" opacity="0.9"/><circle cx="300" cy="445" r="19.2" fill="#2b2a28" opacity="0.9"/><circle cx="454.5" cy="95.5" r="18.9" fill="#efe7d6" opacity="0.9"/><path d="M454.2 178A31.2 31.2 0 0 1 423 209.2" fill="none" stroke="#2b2a28" stroke-width="1.4"/><path d="M423 178L423 209.2" stroke="#2b2a28" stroke-width="3"/><path d="M879 101A70 70 0 0 1 809 171" fill="none" stroke="#2b2a28" stroke-width="1.4"/><path d="M809 101L809 171" stroke="#2b2a28" stroke-width="3"/><path d="M960.6 586A177.6 177.6 0 0 0 783 408.4" fill="none" stroke="#2b2a28" stroke-width="1.4"/><path d="M783 586L783 408.4" stroke="#2b2a28" stroke-width="3"/></g>
+<rect x="46" y="46" width="1108" height="708" fill="none" stroke="#2b2a28" stroke-width="1"/>
+<rect width="1200" height="800" fill="#fff" filter="url(#paper)"/>
+<text x="1178" y="782" text-anchor="end" font-family="Georgia, serif" font-size="13" fill="#2b2a28" opacity="0.4">thira-gallery · 012</text>
+</svg>

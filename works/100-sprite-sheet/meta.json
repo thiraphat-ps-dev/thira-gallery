@@ -1,0 +1,10 @@
+{
+  "id": "100",
+  "slug": "100-sprite-sheet",
+  "title": "Sprite Sheet",
+  "titleTh": "สไปรต์ชีต",
+  "date": "2026-12-11",
+  "series": "Graphic design",
+  "style": "Pixel art sprite sheet",
+  "notes": "An 8-bit sprite sheet of six original characters, 16×16 each, five frames per row (idle, idle, move, move, hit). Sprites are built from small shape routines with automatic shading and a one-pixel outline, then laid out on transparency checkers."
+}

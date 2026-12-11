@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<title>Courtyard of Eight</title>
+<defs>
+  <symbol id="sa" overflow="visible">
+    <path d="M0 -80L17.76 -42.87L56.57 -56.57L42.87 -17.76L80 0L42.87 17.76L56.57 56.57L17.76 42.87L0 80L-17.76 42.87L-56.57 56.57L-42.87 17.76L-80 0L-42.87 -17.76L-56.57 -56.57L-17.76 -42.87Z" fill="#c4532d" stroke="#0b1530" stroke-width="9" stroke-linejoin="miter"/>
+    <path d="M0 -80L17.76 -42.87L56.57 -56.57L42.87 -17.76L80 0L42.87 17.76L56.57 56.57L17.76 42.87L0 80L-17.76 42.87L-56.57 56.57L-42.87 17.76L-80 0L-42.87 -17.76L-56.57 -56.57L-17.76 -42.87Z" fill="none" stroke="#f1e6cc" stroke-width="5"/>
+    <path d="M17.14 -41.39L22.63 -22.63L41.39 -17.14L32 0L41.39 17.14L22.63 22.63L17.14 41.39L0 32L-17.14 41.39L-22.63 22.63L-41.39 17.14L-32 0L-41.39 -17.14L-22.63 -22.63L-17.14 -41.39L0 -32Z" fill="#e0a32e" stroke="#0b1530" stroke-width="2"/>
+    <path d="M14.71 -14.71L14.71 0L14.71 14.71L0 14.71L-14.71 14.71L-14.71 0L-14.71 -14.71L0 -14.71Z" fill="#147a5c"/>
+    <circle r="4" fill="#f7f1e3"/>
+  </symbol>
+  <symbol id="sb" overflow="visible">
+    <path d="M0 -80L17.76 -42.87L56.57 -56.57L42.87 -17.76L80 0L42.87 17.76L56.57 56.57L17.76 42.87L0 80L-17.76 42.87L-56.57 56.57L-42.87 17.76L-80 0L-42.87 -17.76L-56.57 -56.57L-17.76 -42.87Z" fill="#147a5c" stroke="#0b1530" stroke-width="9" stroke-linejoin="miter"/>
+    <path d="M0 -80L17.76 -42.87L56.57 -56.57L42.87 -17.76L80 0L42.87 17.76L56.57 56.57L17.76 42.87L0 80L-17.76 42.87L-56.57 56.57L-42.87 17.76L-80 0L-42.87 -17.76L-56.57 -56.57L-17.76 -42.87Z" fill="none" stroke="#f1e6cc" stroke-width="5"/>
+    <path d="M17.14 -41.39L22.63 -22.63L41.39 -17.14L32 0L41.39 17.14L22.63 22.63L17.14 41.39L0 32L-17.14 41.39L-22.63 22.63L-41.39 17.14L-32 0L-41.39 -17.14L-22.63 -22.63L-17.14 -41.39L0 -32Z" fill="#f7f1e3" stroke="#0b1530" stroke-width="2"/>
+    <path d="M14.71 -14.71L14.71 0L14.71 14.71L0 14.71L-14.71 14.71L-14.71 0L-14.71 -14.71L0 -14.71Z" fill="#c4532d"/>
+    <circle r="4" fill="#0b1530"/>
+  </symbol>
+  <symbol id="cx" overflow="visible">
+    <path d="M23.43 -23.43L9.6 0L23.43 23.43L0 9.6L-23.43 23.43L-9.6 0L-23.43 -23.43L0 -9.6Z" fill="#2aa0a8" stroke="#0b1530" stroke-width="9" stroke-linejoin="miter"/>
+    <path d="M23.43 -23.43L9.6 0L23.43 23.43L0 9.6L-23.43 23.43L-9.6 0L-23.43 -23.43L0 -9.6Z" fill="none" stroke="#f1e6cc" stroke-width="5"/>
+    <path d="M11.31 -11.31L5.6 0L11.31 11.31L0 5.6L-11.31 11.31L-5.6 0L-11.31 -11.31L0 -5.6Z" fill="#e0a32e"/>
+    <circle r="3.5" fill="#0b1530"/>
+  </symbol>
+  <radialGradient id="pool" cx="0.5" cy="0.5" r="0.7">
+    <stop offset="0" stop-color="#163a7a"/>
+    <stop offset="1" stop-color="#0e2754"/>
+  </radialGradient>
+  <filter id="glaze" x="0" y="0" width="1" height="1">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="3" seed="14" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 -0.38"/>
+    <feComposite in2="SourceGraphic" operator="in"/>
+  </filter>
+  <filter id="pit" x="0" y="0" width="1" height="1">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0.05  0 0 0 0.14 0"/>
+    <feComposite in2="SourceGraphic" operator="in"/>
+  </filter>
+</defs>
+<rect width="1200" height="800" fill="url(#pool)"/>
+<use href="#cx" x="40" y="0"/>
+<use href="#cx" x="200" y="0"/>
+<use href="#cx" x="360" y="0"/>
+<use href="#cx" x="520" y="0"/>
+<use href="#cx" x="680" y="0"/>
+<use href="#cx" x="840" y="0"/>
+<use href="#cx" x="1000" y="0"/>
+<use href="#cx" x="1160" y="0"/>
+<use href="#cx" x="1320" y="0"/>
+<use href="#cx" x="40" y="160"/>
+<use href="#cx" x="200" y="160"/>
+<use href="#cx" x="360" y="160"/>
+<use href="#cx" x="520" y="160"/>
+<use href="#cx" x="680" y="160"/>
+<use href="#cx" x="840" y="160"/>
+<use href="#cx" x="1000" y="160"/>
+<use href="#cx" x="1160" y="160"/>
+<use href="#cx" x="1320" y="160"/>
+<use href="#cx" x="40" y="320"/>
+<use href="#cx" x="200" y="320"/>
+<use href="#cx" x="360" y="320"/>
+<use href="#cx" x="520" y="320"/>
+<use href="#cx" x="680" y="320"/>
+<use href="#cx" x="840" y="320"/>
+<use href="#cx" x="1000" y="320"/>
+<use href="#cx" x="1160" y="320"/>
+<use href="#cx" x="1320" y="320"/>
+<use href="#cx" x="40" y="480"/>
+<use href="#cx" x="200" y="480"/>
+<use href="#cx" x="360" y="480"/>
+<use href="#cx" x="520" y="480"/>
+<use href="#cx" x="680" y="480"/>
+<use href="#cx" x="840" y="480"/>
+<use href="#cx" x="1000" y="480"/>
+<use href="#cx" x="1160" y="480"/>
+<use href="#cx" x="1320" y="480"/>
+<use href="#cx" x="40" y="640"/>
+<use href="#cx" x="200" y="640"/>
+<use href="#cx" x="360" y="640"/>
+<use href="#cx" x="520" y="640"/>
+<use href="#cx" x="680" y="640"/>
+<use href="#cx" x="840" y="640"/>
+<use href="#cx" x="1000" y="640"/>
+<use href="#cx" x="1160" y="640"/>
+<use href="#cx" x="1320" y="640"/>
+<use href="#cx" x="40" y="800"/>
+<use href="#cx" x="200" y="800"/>
+<use href="#cx" x="360" y="800"/>
+<use href="#cx" x="520" y="800"/>
+<use href="#cx" x="680" y="800"/>
+<use href="#cx" x="840" y="800"/>
+<use href="#cx" x="1000" y="800"/>
+<use href="#cx" x="1160" y="800"/>
+<use href="#cx" x="1320" y="800"/>
+<use href="#cx" x="40" y="960"/>
+<use href="#cx" x="200" y="960"/>
+<use href="#cx" x="360" y="960"/>
+<use href="#cx" x="520" y="960"/>
+<use href="#cx" x="680" y="960"/>
+<use href="#cx" x="840" y="960"/>
+<use href="#cx" x="1000" y="960"/>
+<use href="#cx" x="1160" y="960"/>
+<use href="#cx" x="1320" y="960"/>
+<use href="#sb" x="-40" y="-80"/>
+<use href="#sa" x="120" y="-80"/>
+<use href="#sb" x="280" y="-80"/>
+<use href="#sa" x="440" y="-80"/>
+<use href="#sb" x="600" y="-80"/>
+<use href="#sa" x="760" y="-80"/>
+<use href="#sb" x="920" y="-80"/>
+<use href="#sa" x="1080" y="-80"/>
+<use href="#sb" x="1240" y="-80"/>
+<use href="#sa" x="-40" y="80"/>
+<use href="#sb" x="120" y="80"/>
+<use href="#sa" x="280" y="80"/>
+<use href="#sb" x="440" y="80"/>
+<use href="#sa" x="600" y="80"/>
+<use href="#sb" x="760" y="80"/>
+<use href="#sa" x="920" y="80"/>
+<use href="#sb" x="1080" y="80"/>
+<use href="#sa" x="1240" y="80"/>
+<use href="#sb" x="-40" y="240"/>
+<use href="#sa" x="120" y="240"/>
+<use href="#sb" x="280" y="240"/>
+<use href="#sa" x="440" y="240"/>
+<use href="#sb" x="600" y="240"/>
+<use href="#sa" x="760" y="240"/>
+<use href="#sb" x="920" y="240"/>
+<use href="#sa" x="1080" y="240"/>
+<use href="#sb" x="1240" y="240"/>
+<use href="#sa" x="-40" y="400"/>
+<use href="#sb" x="120" y="400"/>
+<use href="#sa" x="280" y="400"/>
+<use href="#sb" x="440" y="400"/>
+<use href="#sa" x="600" y="400"/>
+<use href="#sb" x="760" y="400"/>
+<use href="#sa" x="920" y="400"/>
+<use href="#sb" x="1080" y="400"/>
+<use href="#sa" x="1240" y="400"/>
+<use href="#sb" x="-40" y="560"/>
+<use href="#sa" x="120" y="560"/>
+<use href="#sb" x="280" y="560"/>
+<use href="#sa" x="440" y="560"/>
+<use href="#sb" x="600" y="560"/>
+<use href="#sa" x="760" y="560"/>
+<use href="#sb" x="920" y="560"/>
+<use href="#sa" x="1080" y="560"/>
+<use href="#sb" x="1240" y="560"/>
+<use href="#sa" x="-40" y="720"/>
+<use href="#sb" x="120" y="720"/>
+<use href="#sa" x="280" y="720"/>
+<use href="#sb" x="440" y="720"/>
+<use href="#sa" x="600" y="720"/>
+<use href="#sb" x="760" y="720"/>
+<use href="#sa" x="920" y="720"/>
+<use href="#sb" x="1080" y="720"/>
+<use href="#sa" x="1240" y="720"/>
+<use href="#sb" x="-40" y="880"/>
+<use href="#sa" x="120" y="880"/>
+<use href="#sb" x="280" y="880"/>
+<use href="#sa" x="440" y="880"/>
+<use href="#sb" x="600" y="880"/>
+<use href="#sa" x="760" y="880"/>
+<use href="#sb" x="920" y="880"/>
+<use href="#sa" x="1080" y="880"/>
+<use href="#sb" x="1240" y="880"/>
+<rect width="1200" height="800" fill="#fff" filter="url(#glaze)" opacity="0.10"/>
+<rect width="1200" height="800" fill="#fff" filter="url(#pit)"/>
+<rect x="1050" y="764" width="138" height="26" rx="3" fill="#0e2754" opacity="0.9"/>
+<text x="1178" y="782" text-anchor="end" font-family="Georgia, serif" font-size="13" fill="#f1e6cc" opacity="0.4">thira-gallery · 014</text>
+</svg>

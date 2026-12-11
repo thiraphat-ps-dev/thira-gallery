@@ -1,0 +1,10 @@
+{
+  "id": "016",
+  "slug": "016-ember-comb",
+  "title": "Ember Comb",
+  "titleTh": "รวงผึ้งถ่านแดง",
+  "date": "2026-12-11",
+  "series": "Geometry",
+  "style": "Hexagon heat map",
+  "notes": "A pointy-top hexagon lattice read as a heat map: a smooth noise field sets each cell's colour on a plum→magenta→amber ramp and how much the cell shrinks away from its neighbours."
+}

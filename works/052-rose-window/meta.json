@@ -1,0 +1,10 @@
+{
+  "id": "052",
+  "slug": "052-rose-window",
+  "title": "Rose Window",
+  "titleTh": "หน้าต่างกุหลาบ",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Voronoi stained glass",
+  "notes": "Voronoi stained glass: seeds laid out in rings, relaxed with Lloyd's algorithm, each cell cut by half-plane clipping."
+}

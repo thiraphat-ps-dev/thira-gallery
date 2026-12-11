@@ -1,0 +1,10 @@
+{
+  "id": "060",
+  "slug": "060-field-lines",
+  "title": "Field Lines",
+  "titleTh": "เส้นสนาม",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Electric field lines",
+  "notes": "Electric field of seven point charges. Lines leave each positive charge evenly spaced and are traced with RK4 until they sink into a negative one."
+}

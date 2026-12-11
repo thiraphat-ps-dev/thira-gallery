@@ -1,0 +1,10 @@
+{
+  "id": "053",
+  "slug": "053-cmy-sunrise",
+  "title": "CMY Sunrise",
+  "titleTh": "รุ่งอรุณ CMY",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "CMY halftone",
+  "notes": "Halftone separation: a sunrise over waves is split into cyan, magenta and yellow, each printed as a dot screen at its own angle."
+}

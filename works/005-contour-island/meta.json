@@ -1,0 +1,10 @@
+{
+  "id": "005",
+  "slug": "005-contour-island",
+  "title": "Contour Island",
+  "titleTh": "เกาะเส้นชั้นความสูง",
+  "date": "2026-12-11",
+  "series": "Graphic design",
+  "style": "Cartography",
+  "notes": "A survey map of an island that does not exist. A noise heightmap with two peaks is traced by marching squares: blue depth lines offshore, brown contours on land, every fifth one heavier, summits marked at the local maxima."
+}

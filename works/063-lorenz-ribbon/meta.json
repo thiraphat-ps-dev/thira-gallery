@@ -1,0 +1,10 @@
+{
+  "id": "063",
+  "slug": "063-lorenz-ribbon",
+  "title": "Lorenz Ribbon",
+  "titleTh": "ริบบิ้นลอเรนซ์",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Lorenz attractor",
+  "notes": "The Lorenz system (σ = 10, ρ = 28, β = 8/3) integrated with RK4 and drawn as a ribbon whose width follows depth, coloured by time."
+}

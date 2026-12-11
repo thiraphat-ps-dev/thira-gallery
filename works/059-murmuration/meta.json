@@ -1,0 +1,10 @@
+{
+  "id": "059",
+  "slug": "059-murmuration",
+  "title": "Murmuration",
+  "titleTh": "ฝูงนกกลางเย็น",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Boids",
+  "notes": "Reynolds boids (separation, alignment, cohesion) chasing a wandering roost point; each bird leaves a fading trail across a dusk sky."
+}

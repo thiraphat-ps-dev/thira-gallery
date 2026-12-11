@@ -1,0 +1,10 @@
+{
+  "id": "065",
+  "slug": "065-mycelium-ring",
+  "title": "Mycelium Ring",
+  "titleTh": "วงเส้นใยรา",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Space colonisation",
+  "notes": "Space colonisation: thousands of food points pull hyphae out from a few spores; each attractor steers its nearest tip until reached. Thickness follows how many tips a strand feeds."
+}

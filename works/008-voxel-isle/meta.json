@@ -1,0 +1,10 @@
+{
+  "id": "008",
+  "slug": "008-voxel-isle",
+  "title": "Voxel Isle",
+  "titleTh": "เกาะบล็อก",
+  "date": "2026-12-11",
+  "series": "Illustration",
+  "style": "Isometric voxel",
+  "notes": "An island built from block columns, drawn isometrically back to front. Height picks the material — sea, sand, grass, forest, rock, snow — and a few red-roofed houses sit near the beach."
+}

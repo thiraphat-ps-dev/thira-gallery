@@ -1,0 +1,10 @@
+{
+  "id": "062",
+  "slug": "062-sunflower-head",
+  "title": "Sunflower Head",
+  "titleTh": "จานทานตะวัน",
+  "date": "2026-12-11",
+  "series": "Algorithm",
+  "style": "Phyllotaxis",
+  "notes": "Vogel's phyllotaxis model: seed n sits at angle n × 137.508° and radius c√n, which makes the 34/55 spiral families appear on their own."
+}

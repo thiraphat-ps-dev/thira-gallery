@@ -1,0 +1,10 @@
+{
+  "id": "091",
+  "slug": "091-ascii-harbour",
+  "title": "ASCII Harbour",
+  "titleTh": "ท่าเรือ ASCII",
+  "date": "2026-12-11",
+  "series": "Graphic design",
+  "style": "ASCII art",
+  "notes": "A moonlit harbour drawn only with monospace characters: every cell picks a glyph by brightness and a colour by what it belongs to (sky, moon, hills, sea, lighthouse)."
+}

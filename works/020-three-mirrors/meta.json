@@ -1,0 +1,10 @@
+{
+  "id": "020",
+  "slug": "020-three-mirrors",
+  "title": "Three Mirrors",
+  "titleTh": "กระจกสามบาน",
+  "date": "2026-12-11",
+  "series": "Geometry",
+  "style": "Kaleidoscope (p6m)",
+  "notes": "A triangular-mirror kaleidoscope: random glassy shards are dropped into one 30-60-90 triangle, reflected twelve times into a hexagon, and the hexagon repeats across the plane (p6m symmetry)."
+}

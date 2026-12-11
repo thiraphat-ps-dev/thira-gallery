@@ -1,0 +1,10 @@
+{
+  "id": "012",
+  "slug": "012-floor-plan-of-a-quiet-house",
+  "title": "Floor Plan of a Quiet House",
+  "titleTh": "ผังบ้านเงียบ",
+  "date": "2026-12-11",
+  "series": "Geometry",
+  "style": "Recursive subdivision",
+  "notes": "Recursive rectangle subdivision: each room splits near a golden or thirds ratio until it is small enough, then gets a flat earth colour, a hatch, or a single arc like a door swing."
+}
