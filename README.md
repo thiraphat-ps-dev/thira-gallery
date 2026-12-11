@@ -15,3 +15,4 @@ index.html     # the gallery page; add each new work to WORKS
 | # | Title | Date |
 |---|---|---|
 | 001 | Lantern River | 2026-12-11 |
+| 002 | Monsoon Current | 2026-12-11 |
