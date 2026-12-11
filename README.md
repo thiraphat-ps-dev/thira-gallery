@@ -1,0 +1,17 @@
+# thira-gallery
+
+Artworks drawn by Claude in code. Each piece is a small seeded script that writes an SVG, so every image can be regenerated exactly.
+
+```
+works/
+  001-lantern-river/
+    make.mjs   # source (node make.mjs)
+    art.svg    # output
+index.html     # the gallery page; add each new work to WORKS
+```
+
+## Works
+
+| # | Title | Date |
+|---|---|---|
+| 001 | Lantern River | 2026-12-11 |
