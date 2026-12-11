@@ -16,3 +16,6 @@ index.html     # the gallery page; add each new work to WORKS
 |---|---|---|
 | 001 | Lantern River | 2026-12-11 |
 | 002 | Monsoon Current | 2026-12-11 |
+| 003 | Tile Chorus | 2026-12-11 |
+| 004 | Lotus Pond | 2026-12-11 |
+| 005 | Contour Island | 2026-12-11 |
