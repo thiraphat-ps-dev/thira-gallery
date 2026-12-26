@@ -165,4 +165,6 @@ To add a work: make a folder with `make.mjs` + `meta.json`, run `node make.mjs`,
 | 194 | Mended with Gold | Graphic design | Kintsugi ceramic |
 | 195 | Twelve Matchboxes | Graphic design | Three-ink letterpress |
 | 196 | The Queen and Her Cat | Graphic design | Playing card |
+| 197 | Three Over, Three Under | Geometry | Split-bamboo wickerwork |
+| 198 | Salt at First Light | Landscape | One-point perspective, mirrored water |
 <!-- works:end -->

@@ -1,5 +1,27 @@
 [
  {
+  "id": "198",
+  "slug": "198-salt-at-first-light",
+  "title": "Salt at First Light",
+  "titleTh": "นาเกลือยามแสงแรก",
+  "date": "2026-12-26",
+  "series": "Landscape",
+  "style": "One-point perspective, mirrored water",
+  "notes": "A Samut Sakhon salt farm at sunrise, placed on a ground plane seen by a single pinhole camera, so the dikes meet at one point and the evenly spaced salt cones shrink correctly. Each reflection is the same drawing flipped about its own waterline, then rippled a little.",
+  "kb": 116
+ },
+ {
+  "id": "197",
+  "slug": "197-three-over-three-under",
+  "title": "Three Over, Three Under",
+  "titleTh": "ยกสามข่มสาม",
+  "date": "2026-12-26",
+  "series": "Geometry",
+  "style": "Split-bamboo wickerwork",
+  "notes": "Split bamboo seen close up: a three-over, three-under twill whose order turns back at regular intervals. The upright strips are smoked dark and the cross strips left pale, so the nested diamonds come from the weaving alone. Each float is shaded, grained and shadowed separately.",
+  "kb": 250
+ },
+ {
   "id": "196",
   "slug": "196-queen-and-her-cat",
   "title": "The Queen and Her Cat",
@@ -954,7 +976,7 @@
   "series": "Illustration",
   "style": "Line art, off-register",
   "notes": "Line art over off-register colour: a single-weight ink line draws every pot and leaf, while loose flat colour shapes sit underneath, shifted as if printed separately. Which plant stands where, and its leaf count and lean, comes from the seed.",
-  "kb": 53
+  "kb": 52
  },
  {
   "id": "077",
@@ -998,7 +1020,7 @@
   "series": "Illustration",
   "style": "Mid-century poster",
   "notes": "Mid-century travel-poster style: banded flat sky, a five-ink palette, a geometric rocket and a billowing exhaust plume built from seeded stacks of circles in three tones.",
-  "kb": 31
+  "kb": 30
  },
  {
   "id": "073",
@@ -1031,7 +1053,7 @@
   "series": "Illustration",
   "style": "Gouache still life",
   "notes": "Gouache-style still life: flat opaque shapes with wobbly displaced edges, a dark crescent for shade, a pale dab for light, brushy background strokes and a paper grain on top.",
-  "kb": 39
+  "kb": 38
  },
  {
   "id": "065",
@@ -1086,7 +1108,7 @@
   "series": "Algorithm",
   "style": "Wave interference moiré",
   "notes": "Two-source wave interference drawn the analogue way: each source prints its wave crests as rings in one risograph ink, and where crests overlap the multiply blend reveals the hyperbolic nodal lines.",
-  "kb": 6
+  "kb": 5
  },
  {
   "id": "060",
@@ -1372,7 +1394,7 @@
   "series": "Geometry",
   "style": "Hexagon heat map",
   "notes": "A pointy-top hexagon lattice read as a heat map: a smooth noise field sets each cell's colour on a plum→magenta→amber ramp and how much the cell shrinks away from its neighbours.",
-  "kb": 67
+  "kb": 66
  },
  {
   "id": "015",
@@ -1449,7 +1471,7 @@
   "series": "Algorithm",
   "style": "Recursive tree",
   "notes": "A tree grown by recursion: every branch splits into two or three, shorter and thinner, bending a little, until the tips break into heart-shaped bodhi leaves. Someone sits in its shade at sunset.",
-  "kb": 439
+  "kb": 436
  },
  {
   "id": "008",
@@ -1460,7 +1482,7 @@
   "series": "Illustration",
   "style": "Isometric voxel",
   "notes": "An island built from block columns, drawn isometrically back to front. Height picks the material — sea, sand, grass, forest, rock, snow — and a few red-roofed houses sit near the beach.",
-  "kb": 206
+  "kb": 204
  },
  {
   "id": "007",
@@ -1471,7 +1493,7 @@
   "series": "Landscape",
   "style": "Low poly",
   "notes": "A painted dawn — sky, sun, three ridges and a lake — sampled onto a jittered triangle mesh. Each triangle takes the colour under its centre, nudged a little brighter or darker.",
-  "kb": 228
+  "kb": 226
  },
  {
   "id": "006",
@@ -1504,7 +1526,7 @@
   "series": "Algorithm",
   "style": "Circle packing",
   "notes": "Looking straight down into a pond. Four hundred lily pads are circle-packed around an open channel of water, a few carry lotus flowers, and one koi slips through the gap.",
-  "kb": 163
+  "kb": 162
  },
  {
   "id": "003",
@@ -1526,7 +1548,7 @@
   "series": "Algorithm",
   "style": "Flow field",
   "notes": "Wind and water in one gesture. Evenly spaced streamlines follow a Perlin flow field that bends around a single eddy, drawn in indigo, river teal, turmeric and vermilion on warm paper, with one red seal left in the calm.",
-  "kb": 199
+  "kb": 198
  },
  {
   "id": "001",
@@ -1537,6 +1559,6 @@
   "series": "Landscape",
   "style": "Layered silhouettes",
   "notes": "A boatman lets go of the last lantern of the night. Mountains are midpoint-displacement ridges, the river mirrors them through a turbulence ripple, and seventy lanterns drift toward the moon, shrinking with distance.",
-  "kb": 59
+  "kb": 58
  }
 ]
