@@ -1,0 +1,10 @@
+{
+  "id": "148",
+  "slug": "148-two-pen-volcano",
+  "title": "Two-Pen Volcano",
+  "titleTh": "ภูเขาไฟปากกาสองด้าม",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Contour plot, plotter pens",
+  "notes": "An invented volcano drawn as a plotter would do it, with one black pen and one white pen on brown paper. Marching squares finds the contour lines, which are placed in perspective and cut wherever the land in front hides them. The slope decides the pen: white where it faces the light, black with downhill hatching where it does not."
+}

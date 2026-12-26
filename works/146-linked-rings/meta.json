@@ -1,0 +1,10 @@
+{
+  "id": "146",
+  "slug": "146-linked-rings",
+  "title": "Linked Rings",
+  "titleTh": "วงแหวนคล้องกันทุกวง",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Hopf fibration",
+  "notes": "Circles from the Hopf fibration, which fills four-dimensional space with rings so that every ring passes once through every other. Three families were turned a little in four dimensions, then projected to three, where each family lies on its own torus. The rings are cut into short shaded pieces and painted from back to front."
+}

@@ -1,5 +1,830 @@
 [
  {
+  "id": "196",
+  "slug": "196-queen-and-her-cat",
+  "title": "The Queen and Her Cat",
+  "titleTh": "ราชินีกับแมวของเธอ",
+  "date": "2026-12-25",
+  "series": "Graphic design",
+  "style": "Playing card",
+  "notes": "An original Queen of Hearts. Only the upper half is drawn: the lower half is the same group turned 180 degrees, with a sash over the join. The brocades are line patterns and the card backs are guilloche rosettes.",
+  "kb": 30
+ },
+ {
+  "id": "195",
+  "slug": "195-twelve-matchboxes",
+  "title": "Twelve Matchboxes",
+  "titleTh": "ไม้ขีดสิบสองกลัก",
+  "date": "2026-12-25",
+  "series": "Graphic design",
+  "style": "Three-ink letterpress",
+  "notes": "An uncut sheet of labels for matchbox brands that never existed. Everything is drawn on three plates, yellow, red and navy, that multiply over buff paper, each a little out of register.",
+  "kb": 54
+ },
+ {
+  "id": "194",
+  "slug": "194-mended-with-gold",
+  "title": "Mended with Gold",
+  "titleTh": "ซ่อมด้วยทอง",
+  "date": "2026-12-25",
+  "series": "Graphic design",
+  "style": "Kintsugi ceramic",
+  "notes": "A mended celadon bowl, shaded as a real surface of revolution. The fracture lines are drawn in the bowl's own coordinates and then projected, so the gold bends with the clay, runs over the lip and turns up again inside.",
+  "kb": 165
+ },
+ {
+  "id": "193",
+  "slug": "193-half-done-garden",
+  "title": "Half-Done Garden",
+  "titleTh": "สวนที่ปักค้างไว้",
+  "date": "2026-12-25",
+  "series": "Graphic design",
+  "style": "Embroidery",
+  "notes": "Embroidery in progress, where every stitch is its own line: satin stitch petals, fishbone leaves, stem stitch and French knots. The shade of each thread comes from the angle it makes with the light, which gives satin stitch its sheen.",
+  "kb": 276
+ },
+ {
+  "id": "192",
+  "slug": "192-forty-four-consonants",
+  "title": "Forty-Four Consonants",
+  "titleTh": "พยัญชนะสี่สิบสี่ตัว",
+  "date": "2026-12-25",
+  "series": "Graphic design",
+  "style": "Type specimen",
+  "notes": "A type specimen of the 44 Thai consonants. The giant kho khwai is not a font glyph but one continuous stroke of constant width, with its construction left showing. The full set runs in dictionary order, inked by tone class.",
+  "kb": 13
+ },
+ {
+  "id": "191",
+  "slug": "191-ko-lom-huan",
+  "title": "Ko Lom Huan",
+  "titleTh": "เกาะลมหวน",
+  "date": "2026-12-25",
+  "series": "Graphic design",
+  "style": "Screenprint travel poster",
+  "notes": "A travel poster for an invented island, laid out like a four-ink screenprint. The inks multiply where they overlap, so the greens and the dark reef are overprints, and depth in the water is a halftone screen that grows towards the bottom.",
+  "kb": 107
+ },
+ {
+  "id": "186",
+  "slug": "186-gone-quiet",
+  "title": "Gone Quiet",
+  "titleTh": "เงียบไปนานแล้ว",
+  "date": "2026-12-25",
+  "series": "Story",
+  "style": "Atmospheric painting",
+  "notes": "A painting in dabs. The robot is a set of plain metal volumes, and moss is grown on it by walking every outline and planting short strokes wherever the surface faces the sky.",
+  "kb": 115
+ },
+ {
+  "id": "185",
+  "slug": "185-how-deep-does-a-carrot-go",
+  "title": "How Deep Does a Carrot Go",
+  "titleTh": "แครอทลึกแค่ไหน",
+  "date": "2026-12-25",
+  "series": "Story",
+  "style": "Flat colour",
+  "notes": "Flat colour with no outlines and no filters. Everything on the planet is drawn upright in its own small frame, then stood on the ground by rotating that frame around the planet's centre. The soil is cut open to show the roots.",
+  "kb": 43
+ },
+ {
+  "id": "184",
+  "slug": "184-chapter-nine-with-rain-outside",
+  "title": "Chapter Nine, With Rain Outside",
+  "titleTh": "บทที่เก้า กับฝนข้างนอก",
+  "date": "2026-12-25",
+  "series": "Story",
+  "style": "Cosy cutaway",
+  "notes": "A cutaway of a hollow oak, built in layers from the back wall forward. One lantern lights it twice: a warm pool added over the furniture, and a dark falloff that closes in at the bark.",
+  "kb": 141
+ },
+ {
+  "id": "183",
+  "slug": "183-the-whale-comes-in-to-dock",
+  "title": "The Whale Comes In to Dock",
+  "titleTh": "วาฬเข้าเทียบท่า",
+  "date": "2026-12-25",
+  "series": "Story",
+  "style": "Coloured engraving",
+  "notes": "Flat tints first, then ink lines whose width swells and thins with the tone. The whale is a surface of length and angle coordinates, so its seams, ribs and engraving all wrap the body.",
+  "kb": 121
+ },
+ {
+  "id": "182",
+  "slug": "182-the-last-lamplighter",
+  "title": "The Last Lamplighter",
+  "titleTh": "คนจุดโคมคนสุดท้าย",
+  "date": "2026-12-25",
+  "series": "Story",
+  "style": "Storybook night",
+  "notes": "A street in true one-point perspective, its cobbles and walls coloured by their distance to the lamps. The lamps are moons, and the ones lit first have already waxed to full.",
+  "kb": 123
+ },
+ {
+  "id": "181",
+  "slug": "181-the-cloud-that-purred",
+  "title": "The Cloud That Purred",
+  "titleTh": "เมฆที่กำลังกรน",
+  "date": "2026-12-25",
+  "series": "Story",
+  "style": "Storybook crayon",
+  "notes": "A storybook crayon drawing of a child under a sleeping cloud. Every shape is a flat undercoat with thousands of short wax strokes laid along its form, then one filter rubs the whole sheet so the paper tooth shows.",
+  "kb": 187
+ },
+ {
+  "id": "175",
+  "slug": "175-after-the-walk",
+  "title": "After the Walk",
+  "titleTh": "หลังจากเดินมาไกล",
+  "date": "2026-12-25",
+  "series": "Objects",
+  "style": "Oil hatching",
+  "notes": "Each boot starts as an outline inflated into a height field, with creases and leather panels pressed into it. The surface is lit from the left and hatched with thousands of short strokes that follow its form. One relief filter over the whole picture makes the strokes stand up like thick paint.",
+  "kb": 278
+ },
+ {
+  "id": "174",
+  "slug": "174-what-the-film-sees",
+  "title": "What the Film Sees",
+  "titleTh": "ภาพที่ฟิล์มเห็น",
+  "date": "2026-12-25",
+  "series": "Objects",
+  "style": "Technical section",
+  "notes": "A single-lens reflex camera cut along its optical axis, at six pixels to the millimetre. The film and the focusing screen sit at equal distances from the 45 degree mirror, and the rays in the prism are reflected by calculation. The path through the lens glass is schematic.",
+  "kb": 29
+ },
+ {
+  "id": "173",
+  "slug": "173-side-c",
+  "title": "Side C",
+  "titleTh": "หน้า C ที่ไม่มีอยู่จริง",
+  "date": "2026-12-25",
+  "series": "Objects",
+  "style": "Retro graphic grid",
+  "notes": "A rack of invented tapes in a small seventies palette, drawn to real cassette proportions, with the amount of tape on each reel worked out from one number. One cassette has left the rack. Its loose tape is a ribbon that rolls as it travels, so the dull and shiny sides take turns.",
+  "kb": 68
+ },
+ {
+  "id": "172",
+  "slug": "172-dear-reader",
+  "title": "Dear Reader",
+  "titleTh": "ถึงผู้อ่านที่รัก",
+  "date": "2026-12-25",
+  "series": "Objects",
+  "style": "Flat perspective render",
+  "notes": "A portable typewriter modelled in centimetres and pushed through one small perspective camera. Every face gets a single flat tone from its angle to the lamp, and the shadows are the same solids slid along the light onto the desk. The letter on the page is laid out on the curve of the paper.",
+  "kb": 163
+ },
+ {
+  "id": "171",
+  "slug": "171-seventeen-jewels",
+  "title": "Seventeen Jewels",
+  "titleTh": "ทับทิมสิบเจ็ดเม็ด",
+  "date": "2026-12-25",
+  "series": "Objects",
+  "style": "Precision metal rendering",
+  "notes": "The back of a mechanical watch, close enough to crop. Every wheel and pinion that touch share a tooth size, sit exactly one pair of radii apart and are turned so a tooth meets a gap. Geneva stripes, circular graining and the shine on turned metal are repeating gradients and stacked sectors.",
+  "kb": 92
+ },
+ {
+  "id": "167",
+  "slug": "167-the-keeper-stays",
+  "title": "The Keeper Stays",
+  "titleTh": "คนเฝ้าประภาคาร",
+  "date": "2026-12-25",
+  "series": "Landscape",
+  "style": "Three-tone woodcut",
+  "notes": "Cut like a woodblock with three tones: black ink, a grey-green second block and bare paper. The wave is drawn between two curves, its back and its hollow face, and the gouge marks are lines blended from one to the other that swell and thin with the light. The spray is a fan of tapered cuts thrown from the point where the water meets the rock, and the sky is carved along the wind.",
+  "kb": 333
+ },
+ {
+  "id": "166",
+  "slug": "166-delta-in-false-colour",
+  "title": "Delta in False Colour",
+  "titleTh": "ปากแม่น้ำจากวงโคจร",
+  "date": "2026-12-25",
+  "series": "Landscape",
+  "style": "False-colour satellite",
+  "notes": "One river splits again and again inside a fan until about twenty-five mouths reach the sea, and each split shares out the width of the parent. A distance field around those channels is cut into filled contours for the farmland, the lagoons and the plumes of silt. Red stands for living plants, as in infrared satellite pictures, and a few thousand small fields line up with the channel nearest to them.",
+  "kb": 287
+ },
+ {
+  "id": "165",
+  "slug": "165-first-clear-ice",
+  "title": "First Clear Ice",
+  "titleTh": "น้ำแข็งใสวันแรก",
+  "date": "2026-12-25",
+  "series": "Landscape",
+  "style": "Ice in depth, from above",
+  "notes": "The ice has real thickness: every crack is a sheet that hangs down from its bright surface line, drawn shifted towards the middle of the picture the way depth looks from straight above. Methane bubbles freeze in stacks, and each disc is smaller, bluer and shifted a little further the deeper it sits. One skater, a long low-sun shadow and the two thin cuts of the blades give the scale.",
+  "kb": 218
+ },
+ {
+  "id": "164",
+  "slug": "164-birches-october",
+  "title": "Birches, October",
+  "titleTh": "ดงเบิร์ชเดือนตุลา",
+  "date": "2026-12-25",
+  "series": "Landscape",
+  "style": "Graphic verticals",
+  "notes": "Four depths of trunks stand in front of a wall of leaf dabs, from flat blue-green posts at the back to wide white ones in front. Every near trunk gets the same marks a real birch has: tapered lenticels that wrap around the curve, branch scars with dark brows, peeling paper and a rough black foot. Light comes from the left, so the shaded edge and the long shadows on the leaf litter fall to the right.",
+  "kb": 277
+ },
+ {
+  "id": "163",
+  "slug": "163-from-inside-the-cave",
+  "title": "From Inside the Cave",
+  "titleTh": "มองอ่าวจากปากถ้ำ",
+  "date": "2026-12-25",
+  "series": "Landscape",
+  "style": "Layered cut-out frame",
+  "notes": "The cave is eleven sheets of rock, each with a slightly larger hole than the last and a darker tone, so the wall steps from the lit lip back to near black. Stalactites are added to the edge curve itself, tapered and leaning a little. Outside, limestone towers grow from steep noisy outlines with an undercut at the waterline, streaked cliffs and tufts of trees, and fade with distance.",
+  "kb": 180
+ },
+ {
+  "id": "162",
+  "slug": "162-the-organ-pipes",
+  "title": "The Organ Pipes",
+  "titleTh": "น้ำตกผาแท่งหิน",
+  "date": "2026-12-25",
+  "series": "Landscape",
+  "style": "Projected hexagonal prisms",
+  "notes": "The basalt is a honeycomb of hexagonal prisms with a height for every cell: a tall curved wall at the back, broken steps in front of it and a pool in the middle. Only the faces that stand clear of their neighbours are projected in true perspective and painted from far to near, each toned by the way it faces the light. The fall is a few hundred tapering strands with mist at its foot, and one visitor gives the scale.",
+  "kb": 229
+ },
+ {
+  "id": "161",
+  "slug": "161-anvil-over-the-plains",
+  "title": "Anvil Over the Plains",
+  "titleTh": "เมฆทั่งเหนือทุ่งราบ",
+  "date": "2026-12-25",
+  "series": "Landscape",
+  "style": "Painterly strokes",
+  "notes": "The thunderhead is a real 3D pile of spheres: every brush stroke finds the sphere it lands on, takes the slope there and sends a shadow ray towards the low sun on the left. About nine thousand strokes in three sizes follow the shape of the cloud, the rain and the wheat. The bolt is a line broken in half again and again, with smaller branches.",
+  "kb": 235
+ },
+ {
+  "id": "160",
+  "slug": "160-kitchen-wreath",
+  "title": "Kitchen Wreath",
+  "titleTh": "พวงเครื่องครัว",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Four-ink block print",
+  "notes": "Chilli, garlic, lime and holy basil set in a ring and printed as if from four carved blocks. Gouge marks, slight misregistration and patchy ink come from the generator.",
+  "kb": 193
+ },
+ {
+  "id": "159",
+  "slug": "159-wildflower-cyanotype",
+  "title": "Wildflower Cyanotype",
+  "titleTh": "ดอกไม้ป่าบนไซยาโนไทป์",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Cyanotype",
+  "notes": "Pressed wildflowers as pale silhouettes on Prussian blue, the way a sun print records them. Thin parts let more light through and turn bluer, and the brushed emulsion stops short of the paper edge.",
+  "kb": 237
+ },
+ {
+  "id": "158",
+  "slug": "158-leaving",
+  "title": "Leaving",
+  "titleTh": "ลาจาก",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Fine line macro",
+  "notes": "A dandelion clock with seeds spread evenly over a sphere, each one an achene, a beak and a parachute of fine hairs. The windward side is bare and the freed seeds drift off, growing as they near the viewer.",
+  "kb": 170
+ },
+ {
+  "id": "157",
+  "slug": "157-twelve-thai-desserts",
+  "title": "Twelve Thai Desserts",
+  "titleTh": "ขนมไทยสิบสองอย่าง",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Flat icon poster",
+  "notes": "Twelve Thai sweets as flat icons on a four by three grid of solid colours, each with its Thai name. One light direction, two or three tones per surface and a flat cast shadow hold the set together.",
+  "kb": 98
+ },
+ {
+  "id": "156",
+  "slug": "156-lit-from-behind",
+  "title": "Lit from Behind",
+  "titleTh": "เห็ดย้อนแสง",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Backlit macro",
+  "notes": "Mushrooms seen from the height of the moss with low sun behind them. The gills are drawn one by one from stem to rim, brightest where the cap is thinnest, over a blurred forest of light discs.",
+  "kb": 264
+ },
+ {
+  "id": "155",
+  "slug": "155-clay-bonsai",
+  "title": "Clay Bonsai",
+  "titleTh": "บอนไซดินปั้น",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Soft clay 3D",
+  "notes": "A windswept bonsai built from hundreds of shaded balls and nested offset strokes, so plain SVG gradients look like modelling clay. Light comes from the upper left and the shadows are blurred contact shapes.",
+  "kb": 138
+ },
+ {
+  "id": "154",
+  "slug": "154-ramen-from-above",
+  "title": "Ramen from Above",
+  "titleTh": "ราเมงมองจากด้านบน",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Crisp vector",
+  "notes": "A ramen bowl seen from directly above, with noodles laid as bundles of parallel strands. Hard-edged shapes, one light from the upper left and a few soft ribbons of steam.",
+  "kb": 235
+ },
+ {
+  "id": "153",
+  "slug": "153-mango-plate",
+  "title": "Mangifera indica",
+  "titleTh": "มะม่วง ภาพพฤกษศาสตร์",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Botanical plate",
+  "notes": "A botanical plate of the mango: fruiting branch, flower panicle, cheek cut in cubes, long section, cross section and the husked stone. Forms are modelled with soft gradients and then worked over with engraved contour lines.",
+  "kb": 261
+ },
+ {
+  "id": "152",
+  "slug": "152-poppies-in-wind",
+  "title": "Poppies in Wind",
+  "titleTh": "ป๊อปปี้ในสายลม",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Loose watercolour",
+  "notes": "Each petal is a stack of slightly different translucent washes multiplied over white paper. A shared filter roughens the edges, pools pigment at the rim and lets colour bleed downwind.",
+  "kb": 155
+ },
+ {
+  "id": "151",
+  "slug": "151-queen-of-the-night",
+  "title": "Queen of the Night",
+  "titleTh": "ราชินีแห่งรัตติกาล",
+  "date": "2026-12-25",
+  "series": "Botanical",
+  "style": "Flat depth layers",
+  "notes": "Split monstera, palm and heart-shaped leaves stacked in flat layers around one night-blooming cereus. Every leaf shares gradients centred on the flower, so it reads as the only lamp in the jungle and the foreground falls to near black.",
+  "kb": 233
+ },
+ {
+  "id": "150",
+  "slug": "150-tide-line-pebbles",
+  "title": "Tide-Line Pebbles",
+  "titleTh": "ก้อนกรวดริมแนวคลื่น",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Superellipse packing",
+  "notes": "A stone beach from straight above. Every pebble is a superellipse, the shape between an ellipse and a rectangle, bent a little out of true and shrunk until it fits the gap it was dropped into. Shading is a stack of flat contours that slide towards the light, and a thin sheet of sea darkens the stones it covers.",
+  "kb": 372
+ },
+ {
+  "id": "149",
+  "slug": "149-two-dragons-woven",
+  "title": "Two Dragons, Woven",
+  "titleTh": "มังกรสองตัวสานกัน",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Dragon curve weave",
+  "notes": "Two dragon curves, each folded ten times from one straight strip. The second is turned half way round and set half a cell off the first, so wherever they overlap every crossing falls exactly in the middle of an edge. Horizontal pieces always go over and vertical ones under, and because the curve turns at every step this gives a true over-and-under weave.",
+  "kb": 213
+ },
+ {
+  "id": "148",
+  "slug": "148-two-pen-volcano",
+  "title": "Two-Pen Volcano",
+  "titleTh": "ภูเขาไฟปากกาสองด้าม",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Contour plot, plotter pens",
+  "notes": "An invented volcano drawn as a plotter would do it, with one black pen and one white pen on brown paper. Marching squares finds the contour lines, which are placed in perspective and cut wherever the land in front hides them. The slope decides the pen: white where it faces the light, black with downhill hatching where it does not.",
+  "kb": 311
+ },
+ {
+  "id": "147",
+  "slug": "147-three-near-starts",
+  "title": "Three Near Starts",
+  "titleTh": "สามจุดเริ่มที่เกือบเท่ากัน",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Double pendulum light trace",
+  "notes": "A long exposure of three double pendulums let go together, their starting angles only a few thousandths of a degree apart. Each carries a red, a green or a blue lamp, so while they still agree the light adds up to white. Then chaos pulls them apart and the colours separate.",
+  "kb": 57
+ },
+ {
+  "id": "146",
+  "slug": "146-linked-rings",
+  "title": "Linked Rings",
+  "titleTh": "วงแหวนคล้องกันทุกวง",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Hopf fibration",
+  "notes": "Circles from the Hopf fibration, which fills four-dimensional space with rings so that every ring passes once through every other. Three families were turned a little in four dimensions, then projected to three, where each family lies on its own torus. The rings are cut into short shaded pieces and painted from back to front.",
+  "kb": 265
+ },
+ {
+  "id": "145",
+  "slug": "145-argument-garden",
+  "title": "Argument Garden",
+  "titleTh": "สวนของจำนวนเชิงซ้อน",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Domain colouring",
+  "notes": "A picture of one complex function with three zeros, three poles and an essential singularity. Colour is the direction of the value at each point, split into eighteen steps, and each terrace marks one more doubling of its size. Both sets of borders were traced with marching squares into flat vector cells, and they always cross at right angles.",
+  "kb": 95
+ },
+ {
+  "id": "144",
+  "slug": "144-crowded-reef",
+  "title": "Crowded Reef",
+  "titleTh": "แนวปะการังที่เบียดกัน",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Differential growth",
+  "notes": "Five closed loops that keep getting longer in a space that does not get bigger. New points are added along each line while every point pushes its neighbours away, so the lines buckle into the folds of brain coral, and the colonies stop where they meet. A dashed stroke across each ridge draws the fine ribs of the skeleton.",
+  "kb": 220
+ },
+ {
+  "id": "143",
+  "slug": "143-one-road-island",
+  "title": "One Road Island",
+  "titleTh": "เกาะที่มีถนนเส้นเดียว",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Space-filling curve map",
+  "notes": "One unbroken Hilbert curve, 6,144 steps long, visits every cell of an invented island and the sea around it. The line is lifted by the height of the land and coloured like a relief map, with the light from the upper left. The road is a closed loop, so the red flag marks both its start and its end.",
+  "kb": 151
+ },
+ {
+  "id": "142",
+  "slug": "142-inside-out-disk",
+  "title": "Inside-Out Disk",
+  "titleTh": "แผ่นกลมที่พลิกในออกนอก",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Hyperbolic tiling",
+  "notes": "The hyperbolic plane tiled by triangles with angles of 90, 60 and 180/7 degrees, drawn in the Poincare disk. Every triangle is a mirror image of its neighbours, so all of them are the same size in that geometry. The gold ring is infinity, and outside it the same tiling is reflected back out in the opposite colours.",
+  "kb": 281
+ },
+ {
+  "id": "141",
+  "slug": "141-enamel-gaskets",
+  "title": "Enamel Gaskets",
+  "titleTh": "เข็มกลัดลงยาวงกลมซ้อนวง",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Circle packing, enamel",
+  "notes": "Three Apollonian gaskets made as a set of enamelled brooches. Each starts from four circles that all touch, and Descartes' circle theorem gives the exact circle for every gap that is left, down to grains of gold. The enamel colour comes from the curvature of the circle, and the larger cells have engine-turned lines under the glaze.",
+  "kb": 82
+ },
+ {
+  "id": "137",
+  "slug": "137-watermelon-stone",
+  "title": "Watermelon Stone",
+  "titleTh": "ศิลาสีแตงโม",
+  "date": "2026-12-25",
+  "series": "Science",
+  "style": "Faceted gem rendering",
+  "notes": "A cluster of tourmaline crystals on dark rock. Each one is a hexagonal prism with a pyramid cap, turned in 3D, with its far faces drawn first and seen through the near ones. Colour runs along the axis from rose through cream to green.",
+  "kb": 217
+ },
+ {
+  "id": "136",
+  "slug": "136-the-room-behind-the-window",
+  "title": "The Room Behind the Window",
+  "titleTh": "ห้องหลังบานหน้าต่าง",
+  "date": "2026-12-25",
+  "series": "Science",
+  "style": "Radial fibres",
+  "notes": "An iris, very close. Thousands of fibres run from the pupil to the rim, wavering with shared noise and steering round the dark crypts. A paned window and a standing figure sit in the reflection.",
+  "kb": 286
+ },
+ {
+  "id": "135",
+  "slug": "135-dust-from-a-flower",
+  "title": "Dust From a Flower",
+  "titleTh": "ละอองจากดอกไม้",
+  "date": "2026-12-25",
+  "series": "Science",
+  "style": "False-colour micrograph",
+  "notes": "Pollen on a petal, in the manner of a tinted scanning electron micrograph. Every grain is a small 3D model: spines are faceted cones on a sphere and nets are spherical Voronoi cells. Steep faces are drawn brighter, as they are under an electron beam.",
+  "kb": 289
+ },
+ {
+  "id": "134",
+  "slug": "134-the-household-sky",
+  "title": "The Household Sky",
+  "titleTh": "แผนที่ดาวประจำบ้าน",
+  "date": "2026-12-25",
+  "series": "Science",
+  "style": "Antique celestial map",
+  "notes": "An old star chart of constellations that never were: a sleeping cat, a kettle, a paper boat, a lost key. Each figure is engraved in cream over a hand-tinted blue hemisphere with a polar grid, and its stars sit on real points of the drawing.",
+  "kb": 82
+ },
+ {
+  "id": "133",
+  "slug": "133-four-minutes-of-night",
+  "title": "Four Minutes of Night",
+  "titleTh": "กลางคืนสี่นาที",
+  "date": "2026-12-25",
+  "series": "Science",
+  "style": "Radial filaments",
+  "notes": "A total solar eclipse over a ridge of watchers. Three thousand fine filaments leave the limb of the Sun and bend toward the nearest of five streamers or fan out over a pole. One radial mask dims them all with distance.",
+  "kb": 260
+ },
+ {
+  "id": "132",
+  "slug": "132-brass-heavens",
+  "title": "Brass Heavens",
+  "titleTh": "ฟ้าทองเหลือง",
+  "date": "2026-12-25",
+  "series": "Science",
+  "style": "Metal rendering",
+  "notes": "A table orrery seen from slightly above. Every turned part shares one side-lit brass gradient, the gears have real teeth in perspective, and the arms are sorted from far to near around the column.",
+  "kb": 92
+ },
+ {
+  "id": "131",
+  "slug": "131-shadow-of-the-moons",
+  "title": "Shadow of the Moons",
+  "titleTh": "เงาของดวงจันทร์",
+  "date": "2026-12-25",
+  "series": "Science",
+  "style": "Painterly planet",
+  "notes": "A ringed gas giant, close up. The clouds are brush strokes that follow the contours of a warped latitude field, so bands curl and a storm closes on itself. The shadows of the rings, the moons and the planet are all ray-cast from one light direction.",
+  "kb": 210
+ },
+ {
+  "id": "128",
+  "slug": "128-sailom-underground",
+  "title": "Sailom Underground",
+  "titleTh": "รถไฟใต้ดินนครสายลม",
+  "date": "2026-12-25",
+  "series": "Architecture",
+  "style": "Transit diagram",
+  "notes": "The network map of an invented city on a folded pocket sheet, with Thai and English station names that are all made up. Six lines run only at 0, 45 and 90 degrees, and every crossing is an interchange worked out on one coordinate grid.",
+  "kb": 36
+ },
+ {
+  "id": "127",
+  "slug": "127-the-palm-house",
+  "title": "The Palm House",
+  "titleTh": "เรือนกระจกต้นปาล์ม",
+  "date": "2026-12-25",
+  "series": "Architecture",
+  "style": "Line and flat colour",
+  "notes": "A glass and iron palm house in front elevation, packed until the leaves press on the panes. Plants are flat colour shapes clipped to the glass, and the white glazing bars follow the curve of the roof profile over them. Two open vents have let some leaves out.",
+  "kb": 109
+ },
+ {
+  "id": "126",
+  "slug": "126-window-seat",
+  "title": "Window Seat",
+  "titleTh": "ที่นั่งริมหน้าต่าง",
+  "date": "2026-12-25",
+  "series": "Architecture",
+  "style": "Light dots",
+  "notes": "A city at night from a banking aircraft. Street lamps are laid out on a flat map with ring roads, a river, bridges and an airfield, then projected to the ground far below. Lamps of one colour and size share a single path.",
+  "kb": 86
+ },
+ {
+  "id": "125",
+  "slug": "125-hangers-in-fog",
+  "title": "Hangers in Fog",
+  "titleTh": "สะพานแขวนในหมอก",
+  "date": "2026-12-25",
+  "series": "Architecture",
+  "style": "Minimal tonal",
+  "notes": "A suspension bridge seen from the water. Towers, parabolic cables, hangers and deck truss are placed in metres and projected, and each piece is mixed towards the fog colour by its own distance. The small red boat is the only warm colour.",
+  "kb": 130
+ },
+ {
+  "id": "124",
+  "slug": "124-the-long-reading-room",
+  "title": "The Long Reading Room",
+  "titleTh": "ห้องอ่านหนังสือสุดสายตา",
+  "date": "2026-12-25",
+  "series": "Architecture",
+  "style": "Etching",
+  "notes": "An invented library drawn as an etching. The hall is a small 3D model: a ray caster works out sun, shade and visibility, then lines that follow the walls, vault and floor are bitten only where it is dark.",
+  "kb": 115
+ },
+ {
+  "id": "123",
+  "slug": "123-four-hundred-steps",
+  "title": "Four Hundred Steps",
+  "titleTh": "บันไดสี่ร้อยขั้น",
+  "date": "2026-12-25",
+  "series": "Architecture",
+  "style": "Naive gouache",
+  "notes": "A harbour town stacked up a hill, laid down row by row from the chapel to the quay with one stairway kept clear. Each house picks its own wall, roof, shutters and washing. One displacement filter over the whole sheet gives the brushy edges.",
+  "kb": 220
+ },
+ {
+  "id": "122",
+  "slug": "122-concrete-noon",
+  "title": "Concrete Noon",
+  "titleTh": "คอนกรีตยามเที่ยง",
+  "date": "2026-12-25",
+  "series": "Architecture",
+  "style": "Four-ink flat",
+  "notes": "Brutalist housing towers in hard sun. A small ray caster fires a ray for every pixel sample and a second one at the sun, so the balcony shadows are true. The result is cut into four flat inks and traced to paths.",
+  "kb": 91
+ },
+ {
+  "id": "121",
+  "slug": "121-the-long-way-down",
+  "title": "The Long Way Down",
+  "titleTh": "บันไดวนสุดสายตา",
+  "date": "2026-12-25",
+  "series": "Architecture",
+  "style": "Shaded geometry",
+  "notes": "A spiral staircase seen from the top of its well. Every tread, baluster and rail is a real 3D point on a helix, projected through one camera and painted from the bottom of the shaft upwards. One person in a red coat leans over the rail to look down.",
+  "kb": 221
+ },
+ {
+  "id": "119",
+  "slug": "119-two-koi-one-red",
+  "title": "Two Koi, One Red",
+  "titleTh": "ปลาคาร์ปสองตัว สีแดงหนึ่งเดียว",
+  "date": "2026-12-25",
+  "series": "Animals",
+  "style": "Sumi ink",
+  "notes": "Two koi circle each other, seen from above. Bodies are swept along a curved spine in layered ink washes, with scales, fin rays and barbels added by a drier brush. One fish carries the only red in the picture.",
+  "kb": 218
+ },
+ {
+  "id": "118",
+  "slug": "118-the-listener",
+  "title": "The Listener",
+  "titleTh": "ผู้ฟังแห่งราตรี",
+  "date": "2026-12-25",
+  "series": "Animals",
+  "style": "Scratchboard",
+  "notes": "An owl on a branch at night, made only of white scratches on black. Thousands of strokes follow the lie of the feathers and grow denser and longer where moonlight from the upper left falls. The amber eyes are the only colour.",
+  "kb": 291
+ },
+ {
+  "id": "117",
+  "slug": "117-three-lines-running",
+  "title": "Three Lines, Running",
+  "titleTh": "สามเส้นที่กำลังวิ่ง",
+  "date": "2026-12-25",
+  "series": "Animals",
+  "style": "Single-line drawing",
+  "notes": "Three galloping horses, each drawn with one unbroken brush line that enters through the tail, rounds the whole animal and its eye, and leaves through the tail again. The legs are posed from joints so each horse is in a different beat of the gallop.",
+  "kb": 96
+ },
+ {
+  "id": "116",
+  "slug": "116-velvet-moth",
+  "title": "Plate 116: Velvet Moth",
+  "titleTh": "ภาพที่ 116: ผีเสื้อกลางคืนกำมะหยี่",
+  "date": "2026-12-25",
+  "series": "Animals",
+  "style": "Scientific plate",
+  "notes": "An invented moth pinned to a specimen card. One pair of wings is combed with thousands of short scale strokes, coloured by their place in the pattern, and then mirrored. The body is fur laid from tail to head.",
+  "kb": 256
+ },
+ {
+  "id": "115",
+  "slug": "115-eight-ideas-at-once",
+  "title": "Eight Ideas at Once",
+  "titleTh": "แปดความคิดในคราวเดียว",
+  "date": "2026-12-25",
+  "series": "Animals",
+  "style": "Copperplate engraving",
+  "notes": "A hand-tinted engraving of an octopus that fills the plate. Every arm is a tapering tube cut by curved strokes that swell on the side away from the light. The water is ruled in long lines that thicken towards the edges.",
+  "kb": 256
+ },
+ {
+  "id": "114",
+  "slug": "114-chameleon-in-pieces",
+  "title": "Chameleon, in Pieces",
+  "titleTh": "กิ้งก่าคาเมเลียนต่อชิ้น",
+  "date": "2026-12-25",
+  "series": "Animals",
+  "style": "Tessera mosaic",
+  "notes": "A mosaic of thousands of small tiles. Square cells are relaxed inside each part of the animal and turned to follow its edge, then coloured by where they sit on the skin. One light pass gives every tile a raised rim.",
+  "kb": 197
+ },
+ {
+  "id": "113",
+  "slug": "113-heron-gilt-hour",
+  "title": "Heron, Gilt Hour",
+  "titleTh": "นกกระสาในชั่วโมงสีทอง",
+  "date": "2026-12-25",
+  "series": "Animals",
+  "style": "Art-nouveau panel",
+  "notes": "A heron steps through shallow water in front of a gilt disc, with irises and reeds that break out over the frame. Contours, plumes and ripples are swelling whiplash lines drawn as filled shapes. Flat colour sits inside a dark ink outline.",
+  "kb": 114
+ },
+ {
+  "id": "112",
+  "slug": "112-what-the-boat-doesnt-know",
+  "title": "What the Boat Doesn't Know",
+  "titleTh": "สิ่งที่เรือลำน้อยไม่รู้",
+  "date": "2026-12-25",
+  "series": "Animals",
+  "style": "Paper-cut depth",
+  "notes": "A cross-section of the sea in stacked sheets of blue card, with a white whale under a very small red boat. Each sheet casts a shadow made of offset copies of its own shape instead of a blur. Slits and throat pleats are cut along the whale's body.",
+  "kb": 49
+ },
+ {
+  "id": "111",
+  "slug": "111-stripes-looking-back",
+  "title": "Stripes, Looking Back",
+  "titleTh": "ลายพาดกลอนที่มองกลับมา",
+  "date": "2026-12-25",
+  "series": "Animals",
+  "style": "Ink stripes",
+  "notes": "A tiger face with no outline, built from tapered black, cream and rust brush strokes laid along the muscles of the head. The cheek stripes run on past the face to become the stripes of the body. Only the eyes and nose are not strokes.",
+  "kb": 208
+ },
+ {
+  "id": "107",
+  "slug": "107-kite-day-batik",
+  "title": "Kite Day Batik",
+  "titleTh": "วันเล่นว่าวลายบาติก",
+  "date": "2026-12-25",
+  "series": "Illustration",
+  "style": "Batik textile",
+  "notes": "Star kites and diamond kites on long tails, drawn the way a batik cloth is waxed: pale resist lines, rows of dots and motif bands over two dye baths. Fine branching cracks let the darker dye into the wax.",
+  "kb": 103
+ },
+ {
+  "id": "106",
+  "slug": "106-long-tail-bow",
+  "title": "Long-Tail Bow",
+  "titleTh": "หัวเรือหางยาว",
+  "date": "2026-12-25",
+  "series": "Illustration",
+  "style": "Flat vector poster",
+  "notes": "The tall prow of a long-tail boat close up, drawn as flat poster shapes with planks fanned between the rail and the waterline. The garlands are strung bead by bead along sagging curves. The boat's shadow lies on the sand below to show how clear the water is.",
+  "kb": 25
+ },
+ {
+  "id": "105",
+  "slug": "105-shophouses-at-noon",
+  "title": "Shophouses at Noon",
+  "titleTh": "ห้องแถวไม้ตอนเที่ยง",
+  "date": "2026-12-25",
+  "series": "Illustration",
+  "style": "Line and watercolour",
+  "notes": "A row of old wooden shophouses in straight elevation, each ruled from its own bay plan. Transparent washes bleed slightly past the pen line, and the light comes from straight above, so every eave and awning drops a band of shade.",
+  "kb": 87
+ },
+ {
+  "id": "104",
+  "slug": "104-som-tam-pok",
+  "title": "Som Tam, Pok!",
+  "titleTh": "ส้มตำ โป๊ก!",
+  "date": "2026-12-25",
+  "series": "Illustration",
+  "style": "Comic ink",
+  "notes": "Papaya salad at the instant the pestle lands, drawn as a comic panel. Heavy ink outlines, flat colour with one hard shadow tone, halftone dots and speed rays that all leave from the mouth of the mortar. The lettering is the sound Thai people give to the pounding.",
+  "kb": 35
+ },
+ {
+  "id": "103",
+  "slug": "103-lanterns-overhead",
+  "title": "Lanterns Overhead",
+  "titleTh": "โคมลอยเหนือหัว",
+  "date": "2026-12-25",
+  "series": "Illustration",
+  "style": "Worm's-eye glow",
+  "notes": "Paper sky lanterns as surfaces of revolution seen through a camera tilted 70 degrees upward, so each one leans to the same zenith. The nearest shows its hoop, crossed wires and burning wax ring. The people reaching up are silhouettes built in the same space.",
+  "kb": 275
+ },
+ {
+  "id": "102",
+  "slug": "102-tuk-tuk-in-pieces",
+  "title": "Tuk-Tuk in Pieces",
+  "titleTh": "ตุ๊กตุ๊กแยกชิ้น",
+  "date": "2026-12-25",
+  "series": "Illustration",
+  "style": "Exploded technical drawing",
+  "notes": "A three-wheeler modelled in metres as extruded profiles, tubes and discs, then drawn in one parallel projection. The parts are pulled apart along the vehicle's own axes and labelled in Thai. The small assembled view uses the very same parts with no offsets.",
+  "kb": 216
+ },
+ {
+  "id": "101",
+  "slug": "101-floating-market",
+  "title": "Floating Market",
+  "titleTh": "ตลาดน้ำจากมุมนก",
+  "date": "2026-12-25",
+  "series": "Illustration",
+  "style": "Gouache top view",
+  "notes": "A canal seen from straight above in opaque gouache colour. Hats, baskets, bowls and the big umbrella are placed in plan on boats at different angles. Fruit is stamped from a few drawn symbols, all lit from the upper left, and every hull drops its shadow into the water.",
+  "kb": 88
+ },
+ {
   "id": "100",
   "slug": "100-sprite-sheet",
   "title": "Sprite Sheet",
@@ -129,7 +954,7 @@
   "series": "Illustration",
   "style": "Line art, off-register",
   "notes": "Line art over off-register colour: a single-weight ink line draws every pot and leaf, while loose flat colour shapes sit underneath, shifted as if printed separately. Which plant stands where, and its leaf count and lean, comes from the seed.",
-  "kb": 52
+  "kb": 53
  },
  {
   "id": "077",
@@ -173,7 +998,7 @@
   "series": "Illustration",
   "style": "Mid-century poster",
   "notes": "Mid-century travel-poster style: banded flat sky, a five-ink palette, a geometric rocket and a billowing exhaust plume built from seeded stacks of circles in three tones.",
-  "kb": 30
+  "kb": 31
  },
  {
   "id": "073",
@@ -206,7 +1031,7 @@
   "series": "Illustration",
   "style": "Gouache still life",
   "notes": "Gouache-style still life: flat opaque shapes with wobbly displaced edges, a dark crescent for shade, a pale dab for light, brushy background strokes and a paper grain on top.",
-  "kb": 38
+  "kb": 39
  },
  {
   "id": "065",
@@ -261,7 +1086,7 @@
   "series": "Algorithm",
   "style": "Wave interference moiré",
   "notes": "Two-source wave interference drawn the analogue way: each source prints its wave crests as rings in one risograph ink, and where crests overlap the multiply blend reveals the hyperbolic nodal lines.",
-  "kb": 5
+  "kb": 6
  },
  {
   "id": "060",
@@ -547,7 +1372,7 @@
   "series": "Geometry",
   "style": "Hexagon heat map",
   "notes": "A pointy-top hexagon lattice read as a heat map: a smooth noise field sets each cell's colour on a plum→magenta→amber ramp and how much the cell shrinks away from its neighbours.",
-  "kb": 66
+  "kb": 67
  },
  {
   "id": "015",
@@ -624,7 +1449,7 @@
   "series": "Algorithm",
   "style": "Recursive tree",
   "notes": "A tree grown by recursion: every branch splits into two or three, shorter and thinner, bending a little, until the tips break into heart-shaped bodhi leaves. Someone sits in its shade at sunset.",
-  "kb": 436
+  "kb": 439
  },
  {
   "id": "008",
@@ -635,7 +1460,7 @@
   "series": "Illustration",
   "style": "Isometric voxel",
   "notes": "An island built from block columns, drawn isometrically back to front. Height picks the material — sea, sand, grass, forest, rock, snow — and a few red-roofed houses sit near the beach.",
-  "kb": 204
+  "kb": 206
  },
  {
   "id": "007",
@@ -646,7 +1471,7 @@
   "series": "Landscape",
   "style": "Low poly",
   "notes": "A painted dawn — sky, sun, three ridges and a lake — sampled onto a jittered triangle mesh. Each triangle takes the colour under its centre, nudged a little brighter or darker.",
-  "kb": 226
+  "kb": 228
  },
  {
   "id": "006",
@@ -679,7 +1504,7 @@
   "series": "Algorithm",
   "style": "Circle packing",
   "notes": "Looking straight down into a pond. Four hundred lily pads are circle-packed around an open channel of water, a few carry lotus flowers, and one koi slips through the gap.",
-  "kb": 162
+  "kb": 163
  },
  {
   "id": "003",
@@ -701,7 +1526,7 @@
   "series": "Algorithm",
   "style": "Flow field",
   "notes": "Wind and water in one gesture. Evenly spaced streamlines follow a Perlin flow field that bends around a single eddy, drawn in indigo, river teal, turmeric and vermilion on warm paper, with one red seal left in the calm.",
-  "kb": 198
+  "kb": 199
  },
  {
   "id": "001",
@@ -712,6 +1537,6 @@
   "series": "Landscape",
   "style": "Layered silhouettes",
   "notes": "A boatman lets go of the last lantern of the night. Mountains are midpoint-displacement ridges, the river mirrors them through a turbulence ripple, and seventy lanterns drift toward the moon, shrinking with distance.",
-  "kb": 58
+  "kb": 59
  }
 ]

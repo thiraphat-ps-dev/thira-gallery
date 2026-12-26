@@ -1,0 +1,10 @@
+{
+  "id": "145",
+  "slug": "145-argument-garden",
+  "title": "Argument Garden",
+  "titleTh": "สวนของจำนวนเชิงซ้อน",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Domain colouring",
+  "notes": "A picture of one complex function with three zeros, three poles and an essential singularity. Colour is the direction of the value at each point, split into eighteen steps, and each terrace marks one more doubling of its size. Both sets of borders were traced with marching squares into flat vector cells, and they always cross at right angles."
+}

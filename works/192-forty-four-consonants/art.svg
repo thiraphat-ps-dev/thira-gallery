@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<title>Forty-Four Consonants</title>
+<defs>
+<filter id="press" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.8 0.5" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 0.9  0 0 0 0 0.86  0 0 0 -7 3.1"/></filter>
+<marker id="ar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#e5381f"/></marker>
+</defs>
+<rect width="1200" height="800" fill="#fbeee6"/>
+<rect width="600" height="800" fill="#e5381f"/>
+<rect width="600" height="800" filter="url(#press)" opacity=".26"/>
+<g stroke="#191b33" stroke-width="1.4" fill="none" opacity=".8">
+<path d="M0 128H600M0 700H600"/><path d="M0 454H600M322 60V760" stroke-dasharray="2 7"/>
+<circle cx="322" cy="340" r="212" stroke-dasharray="8 6"/><path d="M110 60V760M534 60V760" stroke-dasharray="2 7"/></g>
+<g fill="none" stroke="#fbeee6" stroke-width="92" stroke-linejoin="round"><path d="M176 700V640C176 560 156 500 156 400C156 260 220 174 322 174C432 174 488 240 488 352V700"/><path d="M176 700C176 590 206 510 236 460C256 424 296 396 336 392A62 62 0 1 1 274 454C274 420 304 392 336 392" stroke-width="68"/></g>
+<g fill="none" stroke="#e5381f" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"><path d="M336 516A62 62 0 1 1 398 454"/></g>
+<g fill="none" stroke="#e5381f" stroke-width="3" stroke-linecap="round">
+<path d="M322 396Q262 402 232 470Q206 520 192 590" marker-end="url(#ar)"/>
+<path d="M160 480Q152 430 157 372Q168 228 270 184" marker-end="url(#ar)"/>
+<path d="M488 420V600" marker-end="url(#ar)"/></g>
+<circle cx="398" cy="454" r="15" fill="#191b33"/><text x="398" y="460" text-anchor="middle" font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="16" font-weight="700" fill="#fbeee6">1</text><circle cx="160" cy="520" r="15" fill="#191b33"/><text x="160" y="526" text-anchor="middle" font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="16" font-weight="700" fill="#fbeee6">2</text><circle cx="488" cy="380" r="15" fill="#191b33"/><text x="488" y="386" text-anchor="middle" font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="16" font-weight="700" fill="#fbeee6">3</text>
+<text x="28" y="728" text-anchor="start" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="19" font-weight="700" fill="#191b33">เส้นฐาน<tspan dx="8" font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="13" font-weight="400" letter-spacing="1">baseline</tspan></text><text x="28" y="114" text-anchor="start" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="19" font-weight="700" fill="#191b33">เส้นบน<tspan dx="8" font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="13" font-weight="400" letter-spacing="1">top line</tspan></text>
+<path d="M352 470L352 566" stroke="#191b33" stroke-width="1.6"/><circle cx="352" cy="466" r="4" fill="#191b33"/><text x="352" y="590" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="19" font-weight="700" fill="#191b33">หัว<tspan dx="8" font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="13" font-weight="400" letter-spacing="1">loop</tspan></text>
+<text x="644" y="112" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="58" font-weight="700" fill="#191b33">พยัญชนะไทย</text>
+<text x="1156" y="112" text-anchor="end" font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="62" font-weight="700" fill="#e5381f">44</text>
+<rect x="644" y="138" width="512" height="6" fill="#191b33"/>
+<text x="676" y="202" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#e5381f">ก</text>
+<text x="740" y="202" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ข</text>
+<text x="804" y="202" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ฃ</text>
+<circle cx="828" cy="158" r="4" fill="none" stroke="#1f52c4" stroke-width="1.6"/>
+<rect x="836" y="144" width="64" height="82" fill="#f6cfcb"/>
+<text x="868" y="202" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ค</text>
+<text x="932" y="202" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ฅ</text>
+<circle cx="956" cy="158" r="4" fill="none" stroke="#191b33" stroke-width="1.6"/>
+<text x="996" y="202" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ฆ</text>
+<text x="1060" y="202" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ง</text>
+<text x="1124" y="202" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#e5381f">จ</text>
+<text x="676" y="284" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ฉ</text>
+<text x="740" y="284" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ช</text>
+<text x="804" y="284" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ซ</text>
+<text x="868" y="284" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ฌ</text>
+<text x="932" y="284" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ญ</text>
+<text x="996" y="284" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#e5381f">ฎ</text>
+<text x="1060" y="284" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#e5381f">ฏ</text>
+<text x="1124" y="284" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ฐ</text>
+<text x="676" y="366" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ฑ</text>
+<text x="740" y="366" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ฒ</text>
+<text x="804" y="366" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ณ</text>
+<text x="868" y="366" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#e5381f">ด</text>
+<text x="932" y="366" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#e5381f">ต</text>
+<text x="996" y="366" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ถ</text>
+<text x="1060" y="366" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ท</text>
+<text x="1124" y="366" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ธ</text>
+<text x="676" y="448" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">น</text>
+<text x="740" y="448" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#e5381f">บ</text>
+<text x="804" y="448" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#e5381f">ป</text>
+<text x="868" y="448" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ผ</text>
+<text x="932" y="448" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ฝ</text>
+<text x="996" y="448" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">พ</text>
+<text x="1060" y="448" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ฟ</text>
+<text x="1124" y="448" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ภ</text>
+<text x="676" y="530" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ม</text>
+<text x="740" y="530" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ย</text>
+<text x="804" y="530" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ร</text>
+<text x="868" y="530" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ล</text>
+<text x="932" y="530" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ว</text>
+<text x="996" y="530" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ศ</text>
+<text x="1060" y="530" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ษ</text>
+<text x="1124" y="530" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ส</text>
+<text x="676" y="612" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#1f52c4">ห</text>
+<text x="740" y="612" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ฬ</text>
+<text x="804" y="612" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#e5381f">อ</text>
+<text x="868" y="612" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="50" fill="#191b33">ฮ</text>
+<path d="M644 226h512M644 308h512M644 390h512M644 472h512M644 554h512M644 636h512" stroke="#191b33" stroke-width="1" opacity=".35"/>
+<circle cx="916" cy="588" r="4" fill="none" stroke="#191b33" stroke-width="1.6"/>
+<text x="930" y="594" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="17" fill="#191b33">ปัจจุบันเลิกใช้แล้ว</text>
+<text x="930" y="616" font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="12" letter-spacing="1" fill="#191b33">no longer in use</text>
+<rect x="644" y="664" width="99.7" height="16" fill="#e5381f"/><text x="644" y="712" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="22" font-weight="700" fill="#e5381f">กลาง <tspan font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="19">9</tspan></text>
+<rect x="748.7" y="664" width="123" height="16" fill="#1f52c4"/><text x="748.7" y="712" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="22" font-weight="700" fill="#1f52c4">สูง <tspan font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="19">11</tspan></text>
+<rect x="876.7" y="664" width="274.3" height="16" fill="#191b33"/><text x="876.7" y="712" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="22" font-weight="700" fill="#191b33">ต่ำ <tspan font-family="Futura, Century Gothic, Trebuchet MS, sans-serif" font-size="19">24</tspan></text>
+<text x="644" y="750" font-family="Leelawadee UI, Noto Sans Thai Looped, Noto Sans Thai, Thonburi, sans-serif" font-size="17" fill="#191b33">อักษรสามหมู่ ช่วยกำหนดเสียงวรรณยุกต์</text>
+<text x="1178" y="782" text-anchor="end" font-family="Georgia, serif" font-size="13" fill="#191b33" opacity="0.4">thira-gallery · 192</text>
+</svg>

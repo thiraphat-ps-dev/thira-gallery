@@ -1,0 +1,10 @@
+{
+  "id": "149",
+  "slug": "149-two-dragons-woven",
+  "title": "Two Dragons, Woven",
+  "titleTh": "มังกรสองตัวสานกัน",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Dragon curve weave",
+  "notes": "Two dragon curves, each folded ten times from one straight strip. The second is turned half way round and set half a cell off the first, so wherever they overlap every crossing falls exactly in the middle of an edge. Horizontal pieces always go over and vertical ones under, and because the curve turns at every step this gives a true over-and-under weave."
+}

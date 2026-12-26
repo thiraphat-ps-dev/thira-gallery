@@ -1,0 +1,10 @@
+{
+  "id": "142",
+  "slug": "142-inside-out-disk",
+  "title": "Inside-Out Disk",
+  "titleTh": "แผ่นกลมที่พลิกในออกนอก",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Hyperbolic tiling",
+  "notes": "The hyperbolic plane tiled by triangles with angles of 90, 60 and 180/7 degrees, drawn in the Poincare disk. Every triangle is a mirror image of its neighbours, so all of them are the same size in that geometry. The gold ring is infinity, and outside it the same tiling is reflected back out in the opposite colours."
+}

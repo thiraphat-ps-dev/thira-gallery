@@ -1,0 +1,10 @@
+{
+  "id": "143",
+  "slug": "143-one-road-island",
+  "title": "One Road Island",
+  "titleTh": "เกาะที่มีถนนเส้นเดียว",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Space-filling curve map",
+  "notes": "One unbroken Hilbert curve, 6,144 steps long, visits every cell of an invented island and the sea around it. The line is lifted by the height of the land and coloured like a relief map, with the light from the upper left. The road is a closed loop, so the red flag marks both its start and its end."
+}

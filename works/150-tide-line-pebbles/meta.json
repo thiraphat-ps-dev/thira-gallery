@@ -1,0 +1,10 @@
+{
+  "id": "150",
+  "slug": "150-tide-line-pebbles",
+  "title": "Tide-Line Pebbles",
+  "titleTh": "ก้อนกรวดริมแนวคลื่น",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Superellipse packing",
+  "notes": "A stone beach from straight above. Every pebble is a superellipse, the shape between an ellipse and a rectangle, bent a little out of true and shrunk until it fits the gap it was dropped into. Shading is a stack of flat contours that slide towards the light, and a thin sheet of sea darkens the stones it covers."
+}

@@ -14,6 +14,7 @@ works.json      # built index the gallery page reads
 tools/
   build.mjs     # node tools/build.mjs [--render] → works.json + table below
   snap.sh       # SVG → PNG with headless Chrome, for checking a render
+  sheet.mjs     # contact sheet PNG of any works: node tools/sheet.mjs out.png 101-120
 index.html      # the gallery page
 ```
 
@@ -89,4 +90,79 @@ To add a work: make a folder with `make.mjs` + `meta.json`, run `node make.mjs`,
 | 098 | Circuit Garden | Graphic design | PCB layout |
 | 099 | Outrun Horizon | Graphic design | Synthwave |
 | 100 | Sprite Sheet | Graphic design | Pixel art sprite sheet |
+| 101 | Floating Market | Illustration | Gouache top view |
+| 102 | Tuk-Tuk in Pieces | Illustration | Exploded technical drawing |
+| 103 | Lanterns Overhead | Illustration | Worm's-eye glow |
+| 104 | Som Tam, Pok! | Illustration | Comic ink |
+| 105 | Shophouses at Noon | Illustration | Line and watercolour |
+| 106 | Long-Tail Bow | Illustration | Flat vector poster |
+| 107 | Kite Day Batik | Illustration | Batik textile |
+| 111 | Stripes, Looking Back | Animals | Ink stripes |
+| 112 | What the Boat Doesn't Know | Animals | Paper-cut depth |
+| 113 | Heron, Gilt Hour | Animals | Art-nouveau panel |
+| 114 | Chameleon, in Pieces | Animals | Tessera mosaic |
+| 115 | Eight Ideas at Once | Animals | Copperplate engraving |
+| 116 | Plate 116: Velvet Moth | Animals | Scientific plate |
+| 117 | Three Lines, Running | Animals | Single-line drawing |
+| 118 | The Listener | Animals | Scratchboard |
+| 119 | Two Koi, One Red | Animals | Sumi ink |
+| 121 | The Long Way Down | Architecture | Shaded geometry |
+| 122 | Concrete Noon | Architecture | Four-ink flat |
+| 123 | Four Hundred Steps | Architecture | Naive gouache |
+| 124 | The Long Reading Room | Architecture | Etching |
+| 125 | Hangers in Fog | Architecture | Minimal tonal |
+| 126 | Window Seat | Architecture | Light dots |
+| 127 | The Palm House | Architecture | Line and flat colour |
+| 128 | Sailom Underground | Architecture | Transit diagram |
+| 131 | Shadow of the Moons | Science | Painterly planet |
+| 132 | Brass Heavens | Science | Metal rendering |
+| 133 | Four Minutes of Night | Science | Radial filaments |
+| 134 | The Household Sky | Science | Antique celestial map |
+| 135 | Dust From a Flower | Science | False-colour micrograph |
+| 136 | The Room Behind the Window | Science | Radial fibres |
+| 137 | Watermelon Stone | Science | Faceted gem rendering |
+| 141 | Enamel Gaskets | Algorithm | Circle packing, enamel |
+| 142 | Inside-Out Disk | Algorithm | Hyperbolic tiling |
+| 143 | One Road Island | Algorithm | Space-filling curve map |
+| 144 | Crowded Reef | Algorithm | Differential growth |
+| 145 | Argument Garden | Algorithm | Domain colouring |
+| 146 | Linked Rings | Algorithm | Hopf fibration |
+| 147 | Three Near Starts | Algorithm | Double pendulum light trace |
+| 148 | Two-Pen Volcano | Algorithm | Contour plot, plotter pens |
+| 149 | Two Dragons, Woven | Algorithm | Dragon curve weave |
+| 150 | Tide-Line Pebbles | Algorithm | Superellipse packing |
+| 151 | Queen of the Night | Botanical | Flat depth layers |
+| 152 | Poppies in Wind | Botanical | Loose watercolour |
+| 153 | Mangifera indica | Botanical | Botanical plate |
+| 154 | Ramen from Above | Botanical | Crisp vector |
+| 155 | Clay Bonsai | Botanical | Soft clay 3D |
+| 156 | Lit from Behind | Botanical | Backlit macro |
+| 157 | Twelve Thai Desserts | Botanical | Flat icon poster |
+| 158 | Leaving | Botanical | Fine line macro |
+| 159 | Wildflower Cyanotype | Botanical | Cyanotype |
+| 160 | Kitchen Wreath | Botanical | Four-ink block print |
+| 161 | Anvil Over the Plains | Landscape | Painterly strokes |
+| 162 | The Organ Pipes | Landscape | Projected hexagonal prisms |
+| 163 | From Inside the Cave | Landscape | Layered cut-out frame |
+| 164 | Birches, October | Landscape | Graphic verticals |
+| 165 | First Clear Ice | Landscape | Ice in depth, from above |
+| 166 | Delta in False Colour | Landscape | False-colour satellite |
+| 167 | The Keeper Stays | Landscape | Three-tone woodcut |
+| 171 | Seventeen Jewels | Objects | Precision metal rendering |
+| 172 | Dear Reader | Objects | Flat perspective render |
+| 173 | Side C | Objects | Retro graphic grid |
+| 174 | What the Film Sees | Objects | Technical section |
+| 175 | After the Walk | Objects | Oil hatching |
+| 181 | The Cloud That Purred | Story | Storybook crayon |
+| 182 | The Last Lamplighter | Story | Storybook night |
+| 183 | The Whale Comes In to Dock | Story | Coloured engraving |
+| 184 | Chapter Nine, With Rain Outside | Story | Cosy cutaway |
+| 185 | How Deep Does a Carrot Go | Story | Flat colour |
+| 186 | Gone Quiet | Story | Atmospheric painting |
+| 191 | Ko Lom Huan | Graphic design | Screenprint travel poster |
+| 192 | Forty-Four Consonants | Graphic design | Type specimen |
+| 193 | Half-Done Garden | Graphic design | Embroidery |
+| 194 | Mended with Gold | Graphic design | Kintsugi ceramic |
+| 195 | Twelve Matchboxes | Graphic design | Three-ink letterpress |
+| 196 | The Queen and Her Cat | Graphic design | Playing card |
 <!-- works:end -->

@@ -1,0 +1,10 @@
+{
+  "id": "124",
+  "slug": "124-the-long-reading-room",
+  "title": "The Long Reading Room",
+  "titleTh": "ห้องอ่านหนังสือสุดสายตา",
+  "date": "2026-12-25",
+  "series": "Architecture",
+  "style": "Etching",
+  "notes": "An invented library drawn as an etching. The hall is a small 3D model: a ray caster works out sun, shade and visibility, then lines that follow the walls, vault and floor are bitten only where it is dark."
+}

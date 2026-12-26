@@ -1,0 +1,496 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<title>Twelve Matchboxes</title>
+<defs>
+<pattern id="hy" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="2.5" cy="2.5" r="1.6" fill="#f6b526"/></pattern>
+<pattern id="hr" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="2.5" cy="2.5" r="1.5" fill="#e2432d"/></pattern>
+<pattern id="hk" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2.2" cy="2.2" r="1.1" fill="#22305f"/></pattern>
+<clipPath id="lb"><path d="M-131 -111h262v222h-262Z"/></clipPath>
+<clipPath id="pn"><path d="M0 -30C28 -30 38 -8 38 14C38 40 24 57 0 57C-24 57 -38 40 -38 14C-38 -8 -28 -30 0 -30Z"/></clipPath>
+<filter id="wear" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.42" numOctaves="4" seed="12"/><feColorMatrix values="0 0 0 0 .94  0 0 0 0 .89  0 0 0 0 .77  0 0 0 -9 3.1"/></filter>
+<filter id="age" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .36  0 0 0 0 .14  0 0 0 1.5 -.62"/></filter>
+</defs><rect width="1200" height="800" fill="#efe2c4"/>
+<g style="mix-blend-mode:multiply;isolation:isolate" transform="translate(2.6 -1.8)"><g transform="translate(177 154)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#f6b526"/>
+<path d="M-68 -4a68 68 0 1 0 136 0a68 68 0 1 0 -136 0Z" fill="#fff"/>
+<path d="M-68 -4a68 68 0 1 0 136 0a68 68 0 1 0 -136 0Z" fill="url(#hy)"/>
+<path d="M-32 -42C-28 -54 -14 -54 -10 -42C-6 -26 4 -10 22 -8C30 -26 38 -44 58 -54C54 -42 58 -36 70 -40C60 -28 62 -20 74 -20C62 -12 62 -4 68 4C56 4 50 12 44 20C36 38 12 44 -8 38C-30 30 -40 8 -36 -12C-35 -24 -36 -32 -32 -42Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(459 154)" clip-path="url(#lb)">
+<path d="M-70 -10C-52 -42 -8 -52 34 -26C50 -36 64 -46 92 -50C82 -32 80 -20 80 -10C82 4 86 16 94 32C68 28 50 18 36 6C-6 32 -52 22 -70 -4L-60 -7Z" fill="#fff"/>
+<path d="M-20 -42C-10 -62 14 -64 30 -52C22 -46 18 -40 18 -36C4 -44 -8 -44 -20 -42Z" fill="#fff"/>
+<path d="M-92 -33L-85.8 -16.5L-68.2 -15.7L-82 -4.8L-77.3 12.2L-92 2.5L-106.7 12.2L-102 -4.8L-115.8 -15.7L-98.2 -16.5Z" fill="#fff"/>
+<path d="M-92 -33L-85.8 -16.5L-68.2 -15.7L-82 -4.8L-77.3 12.2L-92 2.5L-106.7 12.2L-102 -4.8L-115.8 -15.7L-98.2 -16.5Z" fill="#f6b526"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(741 154)" clip-path="url(#lb)">
+<path d="M0 -78C40 -78 60 -50 56 -22C52 2 24 14 14 32H-14C-24 14 -52 2 -56 -22C-60 -50 -40 -78 0 -78Z" fill="#fff"/>
+<path d="M0 -78C40 -78 60 -50 56 -22C52 2 24 14 14 32H-14C-24 14 -52 2 -56 -22C-60 -50 -40 -78 0 -78Z" fill="#f6b526"/>
+<path d="M-55 -28Q0 -8 55 -28L54 -14Q0 6 -54 -14Z" fill="#fff"/>
+<path d="M-11 44H11L8 58H-8Z" fill="#fff"/>
+<path d="M-11 44H11L8 58H-8Z" fill="#f6b526"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#f6b526"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">ลอยลม</text>
+</g>
+<g transform="translate(1023 154)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#f6b526"/>
+<path d="M-122 52H122V-76H-122Z" fill="#fff"/>
+<path d="M-122 52V26Q-80 6 -30 22T122 8V52Z" fill="#f6b526"/>
+<path d="M56 -44a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z" fill="#f6b526"/>
+<path d="M42 -32H74L70 -12H46Z" fill="#fff"/>
+<path d="M42 -32H74L70 -12H46Z" fill="url(#hy)"/>
+<path d="M45 -40a7 7 0 1 0 14 0a7 7 0 1 0 -14 0ZM57 -41a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(177 396)" clip-path="url(#lb)">
+<path d="M-70 -8a70 70 0 1 0 140 0a70 70 0 1 0 -140 0Z" fill="#f6b526"/>
+<path d="M-46 12C-66 8 -68 -14 -82 -20L-72 -30C-56 -22 -54 -8 -42 -8Z" fill="#fff"/>
+<path d="M44 -12C76 -18 78 26 46 28L47 18C64 14 62 -6 45 -3Z" fill="#fff"/>
+<path d="M-36 -22C-52 -8 -54 26 -34 42H38C58 26 56 -8 38 -22Z" fill="#fff"/>
+<path d="M-34 -24C-26 -40 28 -40 36 -24Z" fill="#fff"/>
+<path d="M-5.5 -42a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0Z" fill="#fff"/>
+<path d="M-30 -8Q-40 10 -30 30L-24 28Q-32 10 -24 -7Z" fill="#fff"/>
+<path d="M7 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM2.5 19.8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM-6.5 19.8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM-11 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM-6.5 4.2a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM2.5 4.2a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(459 396)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#f6b526"/>
+<path d="M-84 -8a84 84 0 1 0 168 0a84 84 0 1 0 -168 0Z" fill="#fff"/>
+<path d="M-84 -8a84 84 0 1 0 168 0a84 84 0 1 0 -168 0Z" fill="url(#hy)"/>
+<path d="M10 -26C34 -28 50 -42 56 -60C34 -56 14 -44 4 -28Z" fill="#fff"/>
+<path d="M-10 -26C-34 -28 -50 -42 -56 -60C-34 -56 -14 -44 -4 -28Z" fill="#fff"/>
+<path d="M6 -28C28 -40 38 -60 36 -82C18 -72 6 -50 2 -28Z" fill="#fff"/>
+<path d="M-6 -28C-28 -40 -38 -60 -36 -82C-18 -72 -6 -50 -2 -28Z" fill="#fff"/>
+<path d="M0 -28C-10 -46 -8 -74 0 -94C8 -74 10 -46 0 -28Z" fill="#fff"/>
+<path d="M0 -30C28 -30 38 -8 38 14C38 40 24 57 0 57C-24 57 -38 40 -38 14C-38 -8 -28 -30 0 -30Z" fill="#fff"/>
+<path d="M0 -30C28 -30 38 -8 38 14C38 40 24 57 0 57C-24 57 -38 40 -38 14C-38 -8 -28 -30 0 -30Z" fill="#f6b526"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(741 396)" clip-path="url(#lb)">
+<path d="M-8 -92A74 74 0 1 0 62 14A62 62 0 1 1 -8 -92Z" fill="#f6b526"/>
+<path d="M-34 34C-32 6 -8 -8 22 -2C46 -2 62 10 60 30C60 42 54 47 46 48C24 57 -14 56 -34 34Z" fill="#fff"/>
+<path d="M18 0C10 -10 11 -26 15 -42L29 -30C35 -32 43 -32 49 -30L62 -42C67 -26 67 -8 59 2C50 13 27 12 18 0Z" fill="#fff"/>
+<path d="M-34 34C-62 40 -72 58 -58 58C-48 58 -42 48 -24 48L-26 38Z" fill="#fff"/>
+<path d="M-108 -84.5L-106.1 -77.9L-99.5 -76L-106.1 -74.1L-108 -67.5L-109.9 -74.1L-116.5 -76L-109.9 -77.9Z" fill="#f6b526"/>
+<path d="M84 -93.9L86.7 -84.7L95.9 -82L86.7 -79.3L84 -70.1L81.3 -79.3L72.1 -82L81.3 -84.7Z" fill="#f6b526"/>
+<path d="M104 11.8L106.3 19.7L114.2 22L106.3 24.3L104 32.2L101.7 24.3L93.8 22L101.7 19.7Z" fill="#f6b526"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#f6b526"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">แมวเฝ้าจันทร์</text>
+</g>
+<g transform="translate(1023 396)" clip-path="url(#lb)">
+<path d="M0 -66C-46 -66 -78 -36 -82 4Q-68 -10 -54 4Q-41 -10 -27 4Q-14 -10 0 4Q14 -10 27 4Q41 -10 54 4Q68 -10 82 4C78 -36 46 -66 0 -66Z" fill="#fff"/>
+<path d="M0 -66C-46 -66 -78 -36 -82 4Q-68 -10 -54 4Q-41 -10 -27 4Q-14 -10 0 4Q14 -10 27 4Q41 -10 54 4Q68 -10 82 4C78 -36 46 -66 0 -66Z" fill="#f6b526"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(177 638)" clip-path="url(#lb)">
+<path d="M20 -48L130 -45.6L128.3 -28.5ZM20 -48L123.9 -11.8L116.9 4ZM20 -48L107.6 18.6L96.1 31.4ZM20 -48L82.7 42.4L67.8 51.1ZM20 -48L51.7 57.3L34.9 61ZM20 -48L17.6 62L0.5 60.3ZM20 -48L-16.2 55.9L-32 48.9ZM20 -48L-46.6 39.6L-59.4 28.1ZM20 -48L-70.4 14.7L-79.1 -0.2ZM20 -48L-85.3 -16.3L-89 -33.1ZM20 -48L-90 -50.4L-88.3 -67.5ZM20 -48L-83.9 -84.2L-76.9 -100ZM20 -48L-67.6 -114.6L-56.1 -127.4ZM20 -48L-42.7 -138.4L-27.8 -147.1ZM20 -48L-11.7 -153.3L5.1 -157ZM20 -48L22.4 -158L39.5 -156.3ZM20 -48L56.2 -151.9L72 -144.9ZM20 -48L86.6 -135.6L99.4 -124.1ZM20 -48L110.4 -110.7L119.1 -95.8ZM20 -48L125.3 -79.7L129 -62.9Z" fill="#f6b526"/>
+<path d="M-122 40h244v22h-244Z" fill="#fff"/>
+<path d="M20 -98C38 -76 52 -62 44 -40C38 -26 4 -26 -2 -42C-8 -58 6 -66 8 -78C14 -74 16 -70 16 -66C24 -74 24 -86 20 -98Z" fill="#fff"/>
+<path d="M20 -98C38 -76 52 -62 44 -40C38 -26 4 -26 -2 -42C-8 -58 6 -66 8 -78C14 -74 16 -70 16 -66C24 -74 24 -86 20 -98Z" fill="#f6b526"/>
+<path d="M17 -40H25L24 34H16Z" fill="#fff"/>
+<path d="M14 -38a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#fff"/>
+<path d="M-122 14L-66 0C-48 -10 -30 -14 -14 -14L22 -10C32 -8 32 4 22 5L6 5C16 6 22 10 20 17C19 22 14 23 8 22C14 26 14 34 6 36C0 37 -8 36 -14 34C-10 42 -16 50 -26 48L-62 44L-122 56Z" fill="#fff"/>
+<path d="M-122 14L-66 0C-48 -10 -30 -14 -14 -14L22 -10C32 -8 32 4 22 5L6 5C16 6 22 10 20 17C19 22 14 23 8 22C14 26 14 34 6 36C0 37 -8 36 -14 34C-10 42 -16 50 -26 48L-62 44L-122 56Z" fill="url(#hy)"/>
+<path d="M-122 6L-76 -4L-68 46L-122 60Z" fill="#fff"/>
+<path d="M-86.5 34a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(459 638)" clip-path="url(#lb)">
+<path d="M4 -60L-131 -104V-30ZM4 -60L131 -104V-30Z" fill="#f6b526"/>
+<path d="M-46 62C-44 44 -30 34 -14 36H26C42 34 54 46 58 62Z" fill="#fff"/>
+<path d="M-12 -44H20L30 40H-22Z" fill="#fff"/>
+<path d="M-9 -72H17V-50H-9Z" fill="#fff"/>
+<path d="M-9 -72H17V-50H-9Z" fill="#f6b526"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(741 638)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#f6b526"/>
+<path d="M-122 58H122V-72H-122Z" fill="#fff"/>
+<path d="M-64 -8C-54 -20 -38 -22 -24 -14C-22 -40 6 -66 56 -74C44 -50 34 -34 18 -20C40 -10 62 4 96 6C70 14 54 14 44 12C62 24 80 34 104 52C66 44 36 28 16 14C8 36 -12 50 -46 56C-34 40 -28 24 -26 10C-40 12 -52 6 -56 0Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(1023 638)" clip-path="url(#lb)">
+<path d="M-92 50C-80 36 -56 34 -30 36H44C54 30 56 8 60 -10C64 -26 88 -26 92 -8C96 10 88 26 82 36C78 46 72 50 62 50Z" fill="#fff"/>
+<path d="M-92 50C-80 36 -56 34 -30 36H44C54 30 56 8 60 -10C64 -26 88 -26 92 -8C96 10 88 26 82 36C78 46 72 50 62 50Z" fill="#f6b526"/>
+<path d="M59 -48a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM85 -46a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" fill="#fff"/>
+<path d="M-48 -8a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#f6b526"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">หอยทากด่วน</text>
+</g>
+<path d="M593 20a7 7 0 1 0 14 0a7 7 0 1 0 -14 0ZM588 20H612M600 8V32" fill="none" stroke="#f6b526" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="mix-blend-mode:multiply;isolation:isolate" transform="translate(-2 1.6)"><g transform="translate(177 154)" clip-path="url(#lb)">
+<path d="M0 10L220 10.6L216.6 48.8ZM0 10L206.5 85.8L190.2 120.5ZM0 10L168.1 151.9L141 178.9ZM0 10L109.5 200.8L74.7 216.9ZM0 10L37.6 226.8L-0.6 230ZM0 10L-38.8 226.6L-75.8 216.5ZM0 10L-110.5 200.2L-141.9 178.1ZM0 10L-168.9 151L-190.8 119.5ZM0 10L-206.9 84.7L-216.8 47.6ZM0 10L-220 9.4L-216.6 -28.8ZM0 10L-206.5 -65.8L-190.2 -100.5ZM0 10L-168.1 -131.9L-141 -158.9ZM0 10L-109.5 -180.8L-74.7 -196.9ZM0 10L-37.6 -206.8L0.6 -210ZM0 10L38.8 -206.6L75.8 -196.5ZM0 10L110.5 -180.2L141.9 -158.1ZM0 10L168.9 -130.9L190.8 -99.5ZM0 10L206.9 -64.7L216.8 -27.6Z" fill="#e2432d"/>
+<path d="M-131 62h262v50h-262Z" fill="#e2432d"/>
+<path d="M-104 -100h208v20h-208Z" fill="#fff"/>
+<path d="M-68 -4a68 68 0 1 0 136 0a68 68 0 1 0 -136 0Z" fill="#fff"/>
+<path d="M-32 -42C-28 -54 -14 -54 -10 -42C-6 -26 4 -10 22 -8C30 -26 38 -44 58 -54C54 -42 58 -36 70 -40C60 -28 62 -20 74 -20C62 -12 62 -4 68 4C56 4 50 12 44 20C36 38 12 44 -8 38C-30 30 -40 8 -36 -12C-35 -24 -36 -32 -32 -42Z" fill="#fff"/>
+<path d="M22 -8C30 -26 38 -44 58 -54C54 -42 58 -36 70 -40C60 -28 62 -20 74 -20C62 -12 62 -4 68 4C56 4 50 12 44 20C34 14 26 4 22 -8Z" fill="#e2432d"/>
+<path d="M-32 -44C-42 -52 -38 -62 -31 -57C-33 -68 -22 -70 -20 -60C-14 -68 -5 -62 -10 -46C-16 -52 -26 -52 -32 -44ZM-34 -32C-42 -28 -42 -14 -35 -14C-28 -16 -28 -26 -30 -32Z" fill="#e2432d"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#e2432d"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">ไก่ขยัน</text>
+</g>
+<g transform="translate(459 154)" clip-path="url(#lb)">
+<path d="M-70 -10C-52 -42 -8 -52 34 -26C50 -36 64 -46 92 -50C82 -32 80 -20 80 -10C82 4 86 16 94 32C68 28 50 18 36 6C-6 32 -52 22 -70 -4L-60 -7Z" fill="#fff"/>
+<path d="M-38 -30C-16 -44 8 -42 34 -26C24 -14 24 -4 36 6C8 22 -20 22 -40 12C-26 0 -26 -16 -38 -30Z" fill="url(#hr)"/>
+<path d="M34 -26C50 -36 64 -46 92 -50C82 -32 80 -20 80 -10C82 4 86 16 94 32C68 28 50 18 36 6C28 -4 28 -14 34 -26ZM-20 -42C-10 -62 14 -64 30 -52C22 -46 18 -40 18 -36C4 -44 -8 -44 -20 -42ZM-6 20C-2 32 8 38 20 38C16 30 16 22 18 15Z" fill="#e2432d"/>
+<path d="M-20 -42C-10 -62 14 -64 30 -52C22 -46 18 -40 18 -36C4 -44 -8 -44 -20 -42Z" fill="#fff"/>
+<path d="M-20 -42C-10 -62 14 -64 30 -52C22 -46 18 -40 18 -36C4 -44 -8 -44 -20 -42Z" fill="#e2432d"/>
+<path d="M-92 -33L-85.8 -16.5L-68.2 -15.7L-82 -4.8L-77.3 12.2L-92 2.5L-106.7 12.2L-102 -4.8L-115.8 -15.7L-98.2 -16.5Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#e2432d"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">ปลาคาบดาว</text>
+</g>
+<g transform="translate(741 154)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#e2432d"/>
+<path d="M-126 20a10 10 0 0 1 6 -18a18 18 0 0 1 34 -6a12 12 0 0 1 24 24Z" fill="#fff"/>
+<path d="M56.8 -46a8 8 0 0 1 4.800000000000001 -14.4a14.4 14.4 0 0 1 27.200000000000003 -4.800000000000001a9.600000000000001 9.600000000000001 0 0 1 19.200000000000003 19.200000000000003Z" fill="#fff"/>
+<path d="M66.2 38a7 7 0 0 1 4.199999999999999 -12.6a12.6 12.6 0 0 1 23.799999999999997 -4.199999999999999a8.399999999999999 8.399999999999999 0 0 1 16.799999999999997 16.799999999999997Z" fill="#fff"/>
+<path d="M0 -78C40 -78 60 -50 56 -22C52 2 24 14 14 32H-14C-24 14 -52 2 -56 -22C-60 -50 -40 -78 0 -78Z" fill="#fff"/>
+<path d="M0 -78C-30 -70 -34 -44 -32 -20C-30 4 -16 16 -9 32H-14C-24 14 -52 2 -56 -22C-60 -50 -40 -78 0 -78ZM0 -78C-10 -60 -12 -40 -11 -20C-10 4 -6 16 -4 32H4C6 16 10 4 11 -20C12 -40 10 -60 0 -78ZM0 -78C30 -70 34 -44 32 -20C30 4 16 16 9 32H14C24 14 52 2 56 -22C60 -50 40 -78 0 -78Z" fill="#e2432d"/>
+<path d="M-55 -28Q0 -8 55 -28L54 -14Q0 6 -54 -14Z" fill="#fff"/>
+<path d="M-11 44H11L8 58H-8Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(1023 154)" clip-path="url(#lb)">
+<path d="M-50 18L-22 -28L-6 20ZM-22 -28H32L-6 20M52 18L30 -40" fill="none" stroke="#e2432d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-27 -40L-6 20" fill="none" stroke="#e2432d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 -32H74L70 -12H46Z" fill="#fff"/>
+<path d="M45 -40a7 7 0 1 0 14 0a7 7 0 1 0 -14 0ZM57 -41a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#fff"/>
+<path d="M45 -40a7 7 0 1 0 14 0a7 7 0 1 0 -14 0ZM57 -41a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#e2432d"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(177 396)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#e2432d"/>
+<path d="M-70 -8a70 70 0 1 0 140 0a70 70 0 1 0 -140 0Z" fill="#fff"/>
+<path d="M-46 12C-66 8 -68 -14 -82 -20L-72 -30C-56 -22 -54 -8 -42 -8Z" fill="#fff"/>
+<path d="M-46 12C-66 8 -68 -14 -82 -20L-72 -30C-56 -22 -54 -8 -42 -8Z" fill="#e2432d"/>
+<path d="M44 -12C76 -18 78 26 46 28L47 18C64 14 62 -6 45 -3Z" fill="#fff"/>
+<path d="M44 -12C76 -18 78 26 46 28L47 18C64 14 62 -6 45 -3Z" fill="#e2432d"/>
+<path d="M-36 -22C-52 -8 -54 26 -34 42H38C58 26 56 -8 38 -22Z" fill="#fff"/>
+<path d="M-36 -22C-52 -8 -54 26 -34 42H38C58 26 56 -8 38 -22Z" fill="#e2432d"/>
+<path d="M-34 -24C-26 -40 28 -40 36 -24Z" fill="#fff"/>
+<path d="M-5.5 -42a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0Z" fill="#fff"/>
+<path d="M-5.5 -42a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0Z" fill="#e2432d"/>
+<path d="M-30 -8Q-40 10 -30 30L-24 28Q-32 10 -24 -7Z" fill="#fff"/>
+<path d="M7 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM2.5 19.8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM-6.5 19.8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM-11 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM-6.5 4.2a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM2.5 4.2a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(459 396)" clip-path="url(#lb)">
+<path d="M0 -100L9.3 -90.3L20.5 -97.7L27.3 -86.2L39.9 -90.9L44.1 -78.1L57.4 -79.9L58.5 -66.5L71.9 -65.4L70.1 -52.1L82.9 -47.9L78.2 -35.3L89.7 -28.5L82.3 -17.3L92 -8L82.3 1.3L89.7 12.5L78.2 19.3L82.9 31.9L70.1 36.1L71.9 49.4L58.5 50.5L57.4 63.9L44.1 62.1L39.9 74.9L27.3 70.2L20.5 81.7L9.3 74.3L0 84L-9.3 74.3L-20.5 81.7L-27.3 70.2L-39.9 74.9L-44.1 62.1L-57.4 63.9L-58.5 50.5L-71.9 49.4L-70.1 36.1L-82.9 31.9L-78.2 19.3L-89.7 12.5L-82.3 1.3L-92 -8L-82.3 -17.3L-89.7 -28.5L-78.2 -35.3L-82.9 -47.9L-70.1 -52.1L-71.9 -65.4L-58.5 -66.5L-57.4 -79.9L-44.1 -78.1L-39.9 -90.9L-27.3 -86.2L-20.5 -97.7L-9.3 -90.3Z" fill="none" stroke="#e2432d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 -26C34 -28 50 -42 56 -60C34 -56 14 -44 4 -28Z" fill="#fff"/>
+<path d="M-10 -26C-34 -28 -50 -42 -56 -60C-34 -56 -14 -44 -4 -28Z" fill="#fff"/>
+<path d="M6 -28C28 -40 38 -60 36 -82C18 -72 6 -50 2 -28Z" fill="#fff"/>
+<path d="M-6 -28C-28 -40 -38 -60 -36 -82C-18 -72 -6 -50 -2 -28Z" fill="#fff"/>
+<path d="M0 -28C-10 -46 -8 -74 0 -94C8 -74 10 -46 0 -28Z" fill="#fff"/>
+<path d="M0 -30C28 -30 38 -8 38 14C38 40 24 57 0 57C-24 57 -38 40 -38 14C-38 -8 -28 -30 0 -30Z" fill="#fff"/>
+<g clip-path="url(#pn)">
+<path d="M-165 -40l120 110M-45 -40l-120 110M-150 -40l120 110M-30 -40l-120 110M-135 -40l120 110M-15 -40l-120 110M-120 -40l120 110M0 -40l-120 110M-105 -40l120 110M15 -40l-120 110M-90 -40l120 110M30 -40l-120 110M-75 -40l120 110M45 -40l-120 110M-60 -40l120 110M60 -40l-120 110M-45 -40l120 110M75 -40l-120 110M-30 -40l120 110M90 -40l-120 110M-15 -40l120 110M105 -40l-120 110M0 -40l120 110M120 -40l-120 110M15 -40l120 110M135 -40l-120 110M30 -40l120 110M150 -40l-120 110M45 -40l120 110M165 -40l-120 110" fill="none" stroke="#e2432d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#e2432d"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">สับปะรดทอง</text>
+</g>
+<g transform="translate(741 396)" clip-path="url(#lb)">
+<path d="M-34 34C-32 6 -8 -8 22 -2C46 -2 62 10 60 30C60 42 54 47 46 48C24 57 -14 56 -34 34Z" fill="#fff"/>
+<path d="M-34 34C-32 6 -8 -8 22 -2C46 -2 62 10 60 30C60 42 54 47 46 48C24 57 -14 56 -34 34Z" fill="#e2432d"/>
+<path d="M18 0C10 -10 11 -26 15 -42L29 -30C35 -32 43 -32 49 -30L62 -42C67 -26 67 -8 59 2C50 13 27 12 18 0Z" fill="#fff"/>
+<path d="M18 0C10 -10 11 -26 15 -42L29 -30C35 -32 43 -32 49 -30L62 -42C67 -26 67 -8 59 2C50 13 27 12 18 0Z" fill="#e2432d"/>
+<path d="M-34 34C-62 40 -72 58 -58 58C-48 58 -42 48 -24 48L-26 38Z" fill="#fff"/>
+<path d="M-34 34C-62 40 -72 58 -58 58C-48 58 -42 48 -24 48L-26 38Z" fill="#e2432d"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(1023 396)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#e2432d"/>
+<path d="M-116 -70l-5 16M-116 -8l-5 16M-106.7 -33l-5 16M-106.7 29l-5 16M-97.4 -56l-5 16M-97.4 6l-5 16M-88.1 -19l-5 16M-88.1 43l-5 16M-78.8 -42l-5 16M-78.8 20l-5 16M-69.5 -65l-5 16M-60.2 -28l-5 16M-50.9 -51l-5 16M-41.6 -14l-5 16M-32.3 -37l-5 16M-23 -60l-5 16M-13.7 -23l-5 16M-4.4 -46l-5 16M4.9 -69l-5 16M14.2 -32l-5 16M23.5 -55l-5 16M32.8 -18l-5 16M42.1 -41l-5 16M51.4 -64l-5 16M60.7 -27l-5 16M70 -50l-5 16M79.3 -13l-5 16M79.3 49l-5 16M88.6 -36l-5 16M88.6 26l-5 16M97.9 -59l-5 16M97.9 3l-5 16M107.2 -22l-5 16M107.2 40l-5 16M116.5 -45l-5 16M116.5 17l-5 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -66C-46 -66 -78 -36 -82 4Q-68 -10 -54 4Q-41 -10 -27 4Q-14 -10 0 4Q14 -10 27 4Q41 -10 54 4Q68 -10 82 4C78 -36 46 -66 0 -66Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(177 638)" clip-path="url(#lb)">
+<path d="M-122 40h244v22h-244Z" fill="#fff"/>
+<path d="M20 -98C38 -76 52 -62 44 -40C38 -26 4 -26 -2 -42C-8 -58 6 -66 8 -78C14 -74 16 -70 16 -66C24 -74 24 -86 20 -98Z" fill="#fff"/>
+<path d="M20 -98C38 -76 52 -62 44 -40C38 -26 4 -26 -2 -42C-8 -58 6 -66 8 -78C14 -74 16 -70 16 -66C24 -74 24 -86 20 -98Z" fill="#e2432d"/>
+<path d="M22 -70C32 -58 36 -50 32 -42C28 -34 14 -34 10 -42C8 -52 18 -54 22 -70Z" fill="#fff"/>
+<path d="M17 -40H25L24 34H16Z" fill="#fff"/>
+<path d="M14 -38a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#fff"/>
+<path d="M14 -38a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#e2432d"/>
+<path d="M-122 14L-66 0C-48 -10 -30 -14 -14 -14L22 -10C32 -8 32 4 22 5L6 5C16 6 22 10 20 17C19 22 14 23 8 22C14 26 14 34 6 36C0 37 -8 36 -14 34C-10 42 -16 50 -26 48L-62 44L-122 56Z" fill="#fff"/>
+<path d="M-122 6L-76 -4L-68 46L-122 60Z" fill="#fff"/>
+<path d="M-122 6L-76 -4L-68 46L-122 60Z" fill="#e2432d"/>
+<path d="M-86.5 34a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#e2432d"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">ก้านเดียวติด</text>
+</g>
+<g transform="translate(459 638)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#e2432d"/>
+<path d="M4 -60L-131 -104V-30ZM4 -60L131 -104V-30Z" fill="#fff"/>
+<path d="M-122 62V34H122V62Z" fill="#fff"/>
+<path d="M-46 62C-44 44 -30 34 -14 36H26C42 34 54 46 58 62Z" fill="#fff"/>
+<path d="M-12 -44H20L30 40H-22Z" fill="#fff"/>
+<path d="M-14 -28H22L24.5 -8H-16.500ZM-18.5 10H27L29 30H-21Z" fill="#e2432d"/>
+<path d="M-9 -72H17V-50H-9Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(741 638)" clip-path="url(#lb)">
+<path d="M-88 14a42 42 0 1 0 84 0a42 42 0 1 0 -84 0Z" fill="#e2432d"/>
+<path d="M-64 -8C-54 -20 -38 -22 -24 -14C-22 -40 6 -66 56 -74C44 -50 34 -34 18 -20C40 -10 62 4 96 6C70 14 54 14 44 12C62 24 80 34 104 52C66 44 36 28 16 14C8 36 -12 50 -46 56C-34 40 -28 24 -26 10C-40 12 -52 6 -56 0Z" fill="#fff"/>
+<path d="M-60 -5C-54 -10 -46 -10 -40 -4C-46 0 -52 2 -57 1Z" fill="#e2432d"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<g transform="translate(1023 638)" clip-path="url(#lb)">
+<path d="M-92 50C-80 36 -56 34 -30 36H44C54 30 56 8 60 -10C64 -26 88 -26 92 -8C96 10 88 26 82 36C78 46 72 50 62 50Z" fill="#fff"/>
+<path d="M59 -48a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM85 -46a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" fill="#fff"/>
+<path d="M-48 -8a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z" fill="#fff"/>
+<path d="M-48 -8a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z" fill="#e2432d"/>
+<path d="M-36 -28Q-28 -42 -12 -46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+</g>
+<path d="M593 20a7 7 0 1 0 14 0a7 7 0 1 0 -14 0ZM588 20H612M600 8V32" fill="none" stroke="#e2432d" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="mix-blend-mode:multiply;isolation:isolate" transform="translate(0 0)"><g transform="translate(177 154)" clip-path="url(#lb)">
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-68 -4a68 68 0 1 0 136 0a68 68 0 1 0 -136 0Z" fill="#fff"/>
+<path d="M-68 -4a68 68 0 1 0 136 0a68 68 0 1 0 -136 0Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-32 -42C-28 -54 -14 -54 -10 -42C-6 -26 4 -10 22 -8C30 -26 38 -44 58 -54C54 -42 58 -36 70 -40C60 -28 62 -20 74 -20C62 -12 62 -4 68 4C56 4 50 12 44 20C36 38 12 44 -8 38C-30 30 -40 8 -36 -12C-35 -24 -36 -32 -32 -42Z" fill="#fff"/>
+<path d="M-32 -42C-28 -54 -14 -54 -10 -42C-6 -26 4 -10 22 -8C30 -26 38 -44 58 -54C54 -42 58 -36 70 -40C60 -28 62 -20 74 -20C62 -12 62 -4 68 4C56 4 50 12 44 20C36 38 12 44 -8 38C-30 30 -40 8 -36 -12C-35 -24 -36 -32 -32 -42Z" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20 4C-8 -8 12 -4 26 8C16 28 -8 30 -18 18C-10 20 -4 18 0 14C-10 16 -18 12 -20 4ZM38 -26Q46 -34 54 -38M34 -14Q46 -22 58 -20M36 2Q46 -6 56 -2" fill="#22305f"/>
+<path d="M38 -26Q46 -34 54 -38M34 -14Q46 -22 58 -20M36 0Q46 -8 56 -4M-30 -22l5 8l5 -8l5 8l4 -7" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-33 -44L-54 -50L-37 -38L-50 -32L-33 -32Z" fill="#22305f"/>
+<path d="M-24.6 -40a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z" fill="#22305f"/>
+<path d="M-4 40V56M-14 60L-4 54L6 60M12 38V54M2 58L12 52L22 58" fill="none" stroke="#22305f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="-86" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="12.5" letter-spacing="1" fill="#22305f">ไม้ขีดไฟ ๔๐ ก้าน</text>
+</g>
+<g transform="translate(459 154)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#22305f"/>
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 12q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0M-122 26q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0M-122 40q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0M-122 54q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0q6.7 -8 13.5 0t13.5 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-70 -10C-52 -42 -8 -52 34 -26C50 -36 64 -46 92 -50C82 -32 80 -20 80 -10C82 4 86 16 94 32C68 28 50 18 36 6C-6 32 -52 22 -70 -4L-60 -7Z" fill="#fff"/>
+<path d="M-20 -42C-10 -62 14 -64 30 -52C22 -46 18 -40 18 -36C4 -44 -8 -44 -20 -42Z" fill="#fff"/>
+<path d="M-22 -28q8 5.5 0 11M-17 -17q8 5.5 0 11M-22 -6q8 5.5 0 11M-17 5q8 5.5 0 11M-11 -28q8 5.5 0 11M-6 -17q8 5.5 0 11M-11 -6q8 5.5 0 11M-6 5q8 5.5 0 11M0 -28q8 5.5 0 11M5 -17q8 5.5 0 11M0 -6q8 5.5 0 11M5 5q8 5.5 0 11M11 -28q8 5.5 0 11M16 -17q8 5.5 0 11M11 -6q8 5.5 0 11M16 5q8 5.5 0 11M27 -17q8 5.5 0 11M22 -6q8 5.5 0 11" fill="none" stroke="#22305f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-40 -30Q-26 -10 -42 12" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-56.6 -14a4.6 4.6 0 1 0 9.2 0a4.6 4.6 0 1 0 -9.2 0Z" fill="#22305f"/>
+<path d="M-54.5 -15.4a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z" fill="#fff"/>
+<path d="M-92 -33L-85.8 -16.5L-68.2 -15.7L-82 -4.8L-77.3 12.2L-92 2.5L-106.7 12.2L-102 -4.8L-115.8 -15.7L-98.2 -16.5Z" fill="#fff"/>
+<path d="M-100 -65.2L-98.2 -59.8L-92.8 -58L-98.2 -56.2L-100 -50.8L-101.8 -56.2L-107.2 -58L-101.8 -59.8Z" fill="#fff"/>
+<path d="M-60 -71.4L-58.7 -67.3L-54.6 -66L-58.7 -64.7L-60 -60.6L-61.3 -64.7L-65.4 -66L-61.3 -67.3Z" fill="#fff"/>
+<path d="M60 -75.2L61.8 -69.8L67.2 -68L61.8 -66.2L60 -60.8L58.2 -66.2L52.8 -68L58.2 -69.8Z" fill="#fff"/>
+<path d="M106 -71.4L107.3 -67.3L111.4 -66L107.3 -64.7L106 -60.6L104.7 -64.7L100.6 -66L104.7 -67.3Z" fill="#fff"/>
+<path d="M112 -6.1L113.5 -1.5L118.1 0L113.5 1.5L112 6.1L110.5 1.5L105.9 0L110.5 -1.5Z" fill="#fff"/>
+<path d="M-28 -76.3L-26.9 -73.1L-23.7 -72L-26.9 -70.9L-28 -67.7L-29.1 -70.9L-32.3 -72L-29.1 -73.1Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="-86" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="12.5" letter-spacing="1" fill="#fff">ไม้ขีดไฟ</text>
+</g>
+<g transform="translate(741 154)" clip-path="url(#lb)">
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -78C40 -78 60 -50 56 -22C52 2 24 14 14 32H-14C-24 14 -52 2 -56 -22C-60 -50 -40 -78 0 -78Z" fill="#fff"/>
+<path d="M30 -68C40 -50 40 -8 12 32H14C24 14 52 2 56 -22C59 -44 48 -62 30 -68Z" fill="url(#hk)"/>
+<path d="M0 -78C40 -78 60 -50 56 -22C52 2 24 14 14 32H-14C-24 14 -52 2 -56 -22C-60 -50 -40 -78 0 -78ZM0 -78C-30 -70 -34 -44 -32 -20C-30 4 -16 16 -9 32H-14C-24 14 -52 2 -56 -22C-60 -50 -40 -78 0 -78ZM0 -78C-10 -60 -12 -40 -11 -20C-10 4 -6 16 -4 32H4C6 16 10 4 11 -20C12 -40 10 -60 0 -78ZM0 -78C30 -70 34 -44 32 -20C30 4 16 16 9 32H14C24 14 52 2 56 -22C60 -50 40 -78 0 -78Z" fill="none" stroke="#22305f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-55 -28Q0 -8 55 -28L54 -14Q0 6 -54 -14Z" fill="#fff"/>
+<path d="M-55 -28Q0 -8 55 -28L54 -14Q0 6 -54 -14Z" fill="#22305f"/>
+<path d="M-28 -19L-26.8 -15.7L-23.2 -15.5L-26 -13.4L-25.1 -10L-28 -11.9L-30.9 -10L-30 -13.4L-32.8 -15.5L-29.2 -15.7ZM0 -16L1.2 -12.7L4.8 -12.5L2 -10.4L2.9 -7L0 -8.9L-2.9 -7L-2 -10.4L-4.8 -12.5L-1.2 -12.7ZM28 -19L29.2 -15.7L32.8 -15.5L30 -13.4L30.9 -10L28 -11.9L25.1 -10L26 -13.4L23.2 -15.5L26.8 -15.7Z" fill="#fff"/>
+<path d="M-13 32L-8 44M13 32L8 44M0 32V44" fill="none" stroke="#22305f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-11 44H11L8 58H-8Z" fill="#fff"/>
+<path d="M-11 44H11L8 58H-8ZM-10 49H10M-5 45V57M5 45V57" fill="none" stroke="#22305f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="-86" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="12.5" letter-spacing="1" fill="#22305f">ไม้ขีดไฟ</text>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#22305f">ลอยลม</text>
+</g>
+<g transform="translate(1023 154)" clip-path="url(#lb)">
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 52H122" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-50 18L-17.7 24.6M-50 18L-25.3 39.8M-50 18L-39.5 49.3M-50 18L-56.6 50.3M-50 18L-71.8 42.7M-50 18L-81.3 28.5M-50 18L-82.3 11.4M-50 18L-74.7 -3.8M-50 18L-60.5 -13.3M-50 18L-43.4 -14.3M-50 18L-28.2 -6.7M-50 18L-18.7 7.5" fill="none" stroke="#22305f" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-83 18a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z" fill="none" stroke="#22305f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 18a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z" fill="#22305f"/>
+<path d="M52 18L84.3 24.6M52 18L76.7 39.8M52 18L62.5 49.3M52 18L45.4 50.3M52 18L30.2 42.7M52 18L20.7 28.5M52 18L19.7 11.4M52 18L27.3 -3.8M52 18L41.5 -13.3M52 18L58.6 -14.3M52 18L73.8 -6.7M52 18L83.3 7.5" fill="none" stroke="#22305f" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19 18a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z" fill="none" stroke="#22305f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48 18a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z" fill="#22305f"/>
+<path d="M-40 -42Q-28 -48 -14 -43" fill="none" stroke="#22305f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 -40L27 -50H40Q48 -48 44 -40M-6 20L2 34M-3 34H8M-6 20L-14 6M-20 6H-9" fill="none" stroke="#22305f" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-14 20a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="none" stroke="#22305f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-50 14L-6 12M-50 22L-6 28" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 -32H74L70 -12H46Z" fill="#fff"/>
+<path d="M42 -32H74L70 -12H46ZM43 -25H72M45 -18H71M52 -32L53 -12M60 -32V-12M67 -32L65 -12" fill="none" stroke="#22305f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M45 -40a7 7 0 1 0 14 0a7 7 0 1 0 -14 0ZM57 -41a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#fff"/>
+<path d="M46 -34L42 -44M58 -34L58 -48M70 -34L75 -44" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#22305f"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">สองล้อ</text>
+<text x="0" y="-86" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="12.5" letter-spacing="1" fill="#22305f">ไม้ขีดไฟ ๔๐ ก้าน</text>
+</g>
+<g transform="translate(177 396)" clip-path="url(#lb)">
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-70 -8a70 70 0 1 0 140 0a70 70 0 1 0 -140 0Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-65 -8a65 65 0 1 0 130 0a65 65 0 1 0 -130 0Z" fill="none" stroke="#22305f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-46 12C-66 8 -68 -14 -82 -20L-72 -30C-56 -22 -54 -8 -42 -8Z" fill="#fff"/>
+<path d="M44 -12C76 -18 78 26 46 28L47 18C64 14 62 -6 45 -3Z" fill="#fff"/>
+<path d="M-36 -22C-52 -8 -54 26 -34 42H38C58 26 56 -8 38 -22Z" fill="#fff"/>
+<path d="M12 -22H38C56 -8 58 26 38 42H16C34 22 30 -4 12 -22Z" fill="url(#hk)"/>
+<path d="M-36 -22C-52 -8 -54 26 -34 42H38C58 26 56 -8 38 -22ZM-46 12C-66 8 -68 -14 -82 -20L-72 -30C-56 -22 -54 -8 -42 -8ZM44 -12C76 -18 78 26 46 28L47 18C64 14 62 -6 45 -3Z" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34 -24C-26 -40 28 -40 36 -24Z" fill="#fff"/>
+<path d="M-34 -24C-26 -40 28 -40 36 -24Z" fill="#22305f"/>
+<path d="M-5.5 -42a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0Z" fill="#fff"/>
+<path d="M-5.5 -42a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-40 42h82v5h-82Z" fill="#22305f"/>
+<path d="M-30 -8Q-40 10 -30 30L-24 28Q-32 10 -24 -7Z" fill="#fff"/>
+<path d="M7 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM2.5 19.8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM-6.5 19.8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM-11 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM-6.5 4.2a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM2.5 4.2a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#fff"/>
+<path d="M-0.4 12a4.4 4.4 0 1 0 8.8 0a4.4 4.4 0 1 0 -8.8 0Z" fill="#22305f"/>
+<path d="M-84 -34q-9 -8 0 -16t0 -16M-72 -42q-7 -7 0 -13t0 -13" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#22305f"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">กาน้ำเดือด</text>
+<text x="0" y="-86" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="12.5" letter-spacing="1" fill="#22305f">ไม้ขีดไฟ ชั้นดี</text>
+</g>
+<g transform="translate(459 396)" clip-path="url(#lb)">
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 -26C34 -28 50 -42 56 -60C34 -56 14 -44 4 -28Z" fill="#fff"/>
+<path d="M10 -26C34 -28 50 -42 56 -60C34 -56 14 -44 4 -28Z" fill="#22305f"/>
+<path d="M10 -26C34 -28 50 -42 56 -60C34 -56 14 -44 4 -28Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10 -26C-34 -28 -50 -42 -56 -60C-34 -56 -14 -44 -4 -28Z" fill="#fff"/>
+<path d="M-10 -26C-34 -28 -50 -42 -56 -60C-34 -56 -14 -44 -4 -28Z" fill="#22305f"/>
+<path d="M-10 -26C-34 -28 -50 -42 -56 -60C-34 -56 -14 -44 -4 -28Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 -28C28 -40 38 -60 36 -82C18 -72 6 -50 2 -28Z" fill="#fff"/>
+<path d="M6 -28C28 -40 38 -60 36 -82C18 -72 6 -50 2 -28Z" fill="#22305f"/>
+<path d="M6 -28C28 -40 38 -60 36 -82C18 -72 6 -50 2 -28Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-6 -28C-28 -40 -38 -60 -36 -82C-18 -72 -6 -50 -2 -28Z" fill="#fff"/>
+<path d="M-6 -28C-28 -40 -38 -60 -36 -82C-18 -72 -6 -50 -2 -28Z" fill="#22305f"/>
+<path d="M-6 -28C-28 -40 -38 -60 -36 -82C-18 -72 -6 -50 -2 -28Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -28C-10 -46 -8 -74 0 -94C8 -74 10 -46 0 -28Z" fill="#fff"/>
+<path d="M0 -28C-10 -46 -8 -74 0 -94C8 -74 10 -46 0 -28Z" fill="#22305f"/>
+<path d="M0 -28C-10 -46 -8 -74 0 -94C8 -74 10 -46 0 -28Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -30C28 -30 38 -8 38 14C38 40 24 57 0 57C-24 57 -38 40 -38 14C-38 -8 -28 -30 0 -30Z" fill="#fff"/>
+<path d="M12 -28C32 -24 38 -8 38 14C38 40 24 57 0 57C26 44 28 0 12 -28Z" fill="url(#hk)"/>
+<path d="M-16.8 -18.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-1.8 -18.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM13.2 -18.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-24.3 -4.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-9.3 -4.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM5.7 -4.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM20.7 -4.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-31.8 9.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-16.8 9.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-1.8 9.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM13.2 9.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM28.2 9.1a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-24.3 22.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-9.3 22.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM5.7 22.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM20.7 22.9a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-16.8 36.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-1.8 36.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM13.2 36.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM-9.3 50.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0ZM5.7 50.4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z" fill="#22305f"/>
+<path d="M0 -30C28 -30 38 -8 38 14C38 40 24 57 0 57C-24 57 -38 40 -38 14C-38 -8 -28 -30 0 -30Z" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(741 396)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#22305f"/>
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-8 -92A74 74 0 1 0 62 14A62 62 0 1 1 -8 -92Z" fill="#fff"/>
+<path d="M-65 -10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0ZM-52 26a10 10 0 1 0 20 0a10 10 0 1 0 -20 0ZM-68 16a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z" fill="url(#hk)"/>
+<path d="M-34 34C-32 6 -8 -8 22 -2C46 -2 62 10 60 30C60 42 54 47 46 48C24 57 -14 56 -34 34Z" fill="#fff"/>
+<path d="M-34 34C-32 6 -8 -8 22 -2C46 -2 62 10 60 30C60 42 54 47 46 48C24 57 -14 56 -34 34Z" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 0C10 -10 11 -26 15 -42L29 -30C35 -32 43 -32 49 -30L62 -42C67 -26 67 -8 59 2C50 13 27 12 18 0Z" fill="#fff"/>
+<path d="M18 0C10 -10 11 -26 15 -42L29 -30C35 -32 43 -32 49 -30L62 -42C67 -26 67 -8 59 2C50 13 27 12 18 0Z" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-14 4q5 9 1 18M-3 -1q5 10 1 19M33 -29v8M39 -30v10M45 -29v8M20 34q14 9 30 2M60 34q-8 -4 -18 2" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 -9q5 5 10 0M46 -9q5 5 10 0M36 -2l3 3l3 -3M39 1v3M18 0l-11 -2M18 4l-10 3M60 0l11 -2M59 4l11 3" fill="none" stroke="#22305f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34 34C-62 40 -72 58 -58 58C-48 58 -42 48 -24 48L-26 38Z" fill="#fff"/>
+<path d="M-24 48C-42 48 -48 58 -58 58C-72 58 -62 40 -34 34M-46 41l5 9M-57 48l5 8" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-108 -84.5L-106.1 -77.9L-99.5 -76L-106.1 -74.1L-108 -67.5L-109.9 -74.1L-116.5 -76L-109.9 -77.9Z" fill="#fff"/>
+<path d="M-96 27.2L-94.5 32.5L-89.2 34L-94.5 35.5L-96 40.8L-97.5 35.5L-102.8 34L-97.5 32.5Z" fill="#fff"/>
+<path d="M84 -93.9L86.7 -84.7L95.9 -82L86.7 -79.3L84 -70.1L81.3 -79.3L72.1 -82L81.3 -84.7Z" fill="#fff"/>
+<path d="M108 -46.8L109.5 -41.5L114.8 -40L109.5 -38.5L108 -33.2L106.5 -38.5L101.2 -40L106.5 -41.5Z" fill="#fff"/>
+<path d="M78 -49.1L79.2 -45.2L83.1 -44L79.2 -42.8L78 -38.9L76.8 -42.8L72.9 -44L76.8 -45.2Z" fill="#fff"/>
+<path d="M104 11.8L106.3 19.7L114.2 22L106.3 24.3L104 32.2L101.7 24.3L93.8 22L101.7 19.7Z" fill="#fff"/>
+<path d="M22 -94.8L23.5 -89.5L28.8 -88L23.5 -86.5L22 -81.2L20.5 -86.5L15.2 -88L20.5 -89.5Z" fill="#fff"/>
+<path d="M-112 -25.1L-110.8 -21.2L-106.9 -20L-110.8 -18.8L-112 -14.9L-113.2 -18.8L-117.1 -20L-113.2 -21.2Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#22305f">แมวเฝ้าจันทร์</text>
+</g>
+<g transform="translate(1023 396)" clip-path="url(#lb)">
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -66C-46 -66 -78 -36 -82 4Q-68 -10 -54 4Q-41 -10 -27 4Q-14 -10 0 4Q14 -10 27 4Q41 -10 54 4Q68 -10 82 4C78 -36 46 -66 0 -66Z" fill="#fff"/>
+<path d="M0 -66C-30 -60 -52 -30 -54 4Q-41 -10 -27 4C-26 -30 -14 -56 0 -66ZM0 -66C14 -56 26 -30 27 4Q41 -10 54 4C52 -30 30 -60 0 -66Z" fill="#22305f"/>
+<path d="M0 -66C-46 -66 -78 -36 -82 4Q-68 -10 -54 4Q-41 -10 -27 4Q-14 -10 0 4Q14 -10 27 4Q41 -10 54 4Q68 -10 82 4C78 -36 46 -66 0 -66ZM0 -66C-46 -60 -80 -26 -82 4M0 -66V4" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -66V-76" fill="none" stroke="#22305f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 2V44Q0 56 11 56T22 46" fill="none" stroke="#22305f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#22305f"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">ร่มเย็น</text>
+<text x="0" y="-86" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="12.5" letter-spacing="1" fill="#22305f">ไม้ขีดไฟ ๔๐ ก้าน</text>
+</g>
+<g transform="translate(177 638)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#22305f"/>
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 -48L130 -45.6L128.3 -28.5ZM20 -48L123.9 -11.8L116.9 4ZM20 -48L107.6 18.6L96.1 31.4ZM20 -48L82.7 42.4L67.8 51.1ZM20 -48L51.7 57.3L34.9 61ZM20 -48L17.6 62L0.5 60.3ZM20 -48L-16.2 55.9L-32 48.9ZM20 -48L-46.6 39.6L-59.4 28.1ZM20 -48L-70.4 14.7L-79.1 -0.2ZM20 -48L-85.3 -16.3L-89 -33.1ZM20 -48L-90 -50.4L-88.3 -67.5ZM20 -48L-83.9 -84.2L-76.9 -100ZM20 -48L-67.6 -114.6L-56.1 -127.4ZM20 -48L-42.7 -138.4L-27.8 -147.1ZM20 -48L-11.7 -153.3L5.1 -157ZM20 -48L22.4 -158L39.5 -156.3ZM20 -48L56.2 -151.9L72 -144.9ZM20 -48L86.6 -135.6L99.4 -124.1ZM20 -48L110.4 -110.7L119.1 -95.8ZM20 -48L125.3 -79.7L129 -62.9Z" fill="#fff"/>
+<path d="M-122 40h244v22h-244Z" fill="#fff"/>
+<path d="M-122 40h244v22h-244Z" fill="#22305f"/>
+<path d="M20 -98C38 -76 52 -62 44 -40C38 -26 4 -26 -2 -42C-8 -58 6 -66 8 -78C14 -74 16 -70 16 -66C24 -74 24 -86 20 -98Z" fill="#fff"/>
+<path d="M20 -98C38 -76 52 -62 44 -40C38 -26 4 -26 -2 -42C-8 -58 6 -66 8 -78C14 -74 16 -70 16 -66C24 -74 24 -86 20 -98Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 -40H25L24 34H16Z" fill="#fff"/>
+<path d="M17 -40H25L24 34H16Z" fill="none" stroke="#22305f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 -38a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#fff"/>
+<path d="M14 -38a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="none" stroke="#22305f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 14L-66 0C-48 -10 -30 -14 -14 -14L22 -10C32 -8 32 4 22 5L6 5C16 6 22 10 20 17C19 22 14 23 8 22C14 26 14 34 6 36C0 37 -8 36 -14 34C-10 42 -16 50 -26 48L-62 44L-122 56Z" fill="#fff"/>
+<path d="M-122 14L-66 0C-48 -10 -30 -14 -14 -14L22 -10C32 -8 32 4 22 5L6 5C16 6 22 10 20 17C19 22 14 23 8 22C14 26 14 34 6 36C0 37 -8 36 -14 34C-10 42 -16 50 -26 48L-62 44L-122 56Z" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 5C-4 6 -14 4 -20 2M8 22C-2 22 -12 20 -18 17M-14 34C-20 34 -26 32 -30 29" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-40 6C-26 -4 -8 -6 8 -4C18 -2 26 0 28 8C28 14 22 15 14 13C2 12 -8 14 -20 20" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 6L-76 -4L-68 46L-122 60Z" fill="#fff"/>
+<path d="M-122 6L-76 -4L-68 46L-122 60Z" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-86.5 34a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(459 638)" clip-path="url(#lb)">
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62V34Q-108 22 -94 34T-66 34T-38 34T-10 34T18 34T46 34T74 34T102 34T130 34V62Z" fill="#22305f"/>
+<path d="M-46 62C-44 44 -30 34 -14 36H26C42 34 54 46 58 62Z" fill="#fff"/>
+<path d="M-46 62C-44 44 -30 34 -14 36H26C42 34 54 46 58 62Z" fill="url(#hk)"/>
+<path d="M-46 62C-44 44 -30 34 -14 36H26C42 34 54 46 58 62Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-12 -44H20L30 40H-22Z" fill="#fff"/>
+<path d="M10 -44H20L30 40H14Z" fill="url(#hk)"/>
+<path d="M-12 -44H20L30 40H-22Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -72H17V-50H-9Z" fill="#fff"/>
+<path d="M-9 -72H17V-50H-9ZM4 -72V-50" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -50h44v6h-44Z" fill="#22305f"/>
+<path d="M-14 -72H22L4 -90Z" fill="#22305f"/>
+<path d="M1 40V26Q5 20 9 26V40ZM2 -20h6v8h-6ZM2 0h6v8h-6Z" fill="#22305f"/>
+<path d="M-122 48q8 -6 16 0t16 0t16 0M66 50q8 -6 16 0t16 0t16 0" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#22305f"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">ประภาคาร</text>
+</g>
+<g transform="translate(741 638)" clip-path="url(#lb)">
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 40H-4M24 40H122M-122 50H-40M-20 50H122" fill="none" stroke="#22305f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-64 -8C-54 -20 -38 -22 -24 -14C-22 -40 6 -66 56 -74C44 -50 34 -34 18 -20C40 -10 62 4 96 6C70 14 54 14 44 12C62 24 80 34 104 52C66 44 36 28 16 14C8 36 -12 50 -46 56C-34 40 -28 24 -26 10C-40 12 -52 6 -56 0Z" fill="#fff"/>
+<path d="M-64 -8C-54 -20 -38 -22 -24 -14C-22 -40 6 -66 56 -74C44 -50 34 -34 18 -20C40 -10 62 4 96 6C70 14 54 14 44 12C62 24 80 34 104 52C66 44 36 28 16 14C8 36 -12 50 -46 56C-34 40 -28 24 -26 10C-40 12 -52 6 -56 0Z" fill="#22305f"/>
+<path d="M-56 0C-50 -6 -40 -6 -32 -2C-14 4 0 8 16 14C0 14 -14 14 -26 10C-40 12 -52 6 -56 0Z" fill="#fff"/>
+<path d="M-60 -5C-54 -10 -46 -10 -40 -4C-46 0 -52 2 -57 1Z" fill="#fff"/>
+<path d="M-49.9 -12a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0Z" fill="#fff"/>
+<path d="M-10 -14C-6 -36 14 -54 40 -64M0 -14C8 -32 20 -44 34 -52M-18 16C-18 30 -24 40 -34 48" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62h244v40h-244Z" fill="#22305f"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#fff">นางแอ่นมาเยือน</text>
+<text x="0" y="-86" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="12.5" letter-spacing="1" fill="#22305f">ไม้ขีดไฟ ชั้นดี</text>
+</g>
+<g transform="translate(1023 638)" clip-path="url(#lb)">
+<path d="M-131 -111h262v222h-262Z" fill="#22305f"/>
+<path d="M-128 -108h256v216h-256Z" fill="none" stroke="#22305f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 -76h244v138h-244Z" fill="#fff"/>
+<path d="M-122 -76h244v138h-244Z" fill="url(#hk)"/>
+<path d="M-122 50H122V62H-122Z" fill="#22305f"/>
+<path d="M-92 50C-80 36 -56 34 -30 36H44C54 30 56 8 60 -10C64 -26 88 -26 92 -8C96 10 88 26 82 36C78 46 72 50 62 50Z" fill="#fff"/>
+<path d="M-92 50C-80 36 -56 34 -30 36H44C54 30 56 8 60 -10C64 -26 88 -26 92 -8C96 10 88 26 82 36C78 46 72 50 62 50Z" fill="none" stroke="#22305f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 -22L64 -46M82 -21L90 -44" fill="none" stroke="#22305f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 -48a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM85 -46a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" fill="#fff"/>
+<path d="M59 -48a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM85 -46a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" fill="#22305f"/>
+<path d="M77.2 -6a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0Z" fill="#22305f"/>
+<path d="M80 6q6 4 10 -2" fill="none" stroke="#22305f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-48 -8a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z" fill="#fff"/>
+<path d="M-48 -8a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z" fill="none" stroke="#22305f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-0.3 -6.9L-0.2 -6.3L-0.2 -5.6L-0.4 -5L-0.8 -4.3L-1.4 -3.7L-2.1 -3.2L-3 -2.8L-4 -2.6L-5.1 -2.5L-6.2 -2.7L-7.4 -3.2L-8.5 -3.9L-9.5 -4.8L-10.4 -6L-11.1 -7.4L-11.6 -8.9L-11.7 -10.6L-11.6 -12.4L-11.1 -14.2L-10.3 -15.9L-9.2 -17.6L-7.8 -19L-6 -20.3L-4 -21.2L-1.8 -21.9L0.5 -22.1L3 -22L5.4 -21.4L7.8 -20.3L10.1 -18.9L12.1 -17L13.8 -14.7L15.2 -12.2L16.1 -9.3L16.5 -6.3L16.5 -3.1L15.9 0L14.7 3.1L13 6L10.8 8.7L8.1 11L5 12.8L1.6 14.1L-2.1 14.9L-6 15L-9.9 14.5L-13.7 13.3L-17.3 11.5L-20.7 9L-23.6 6L-26.1 2.4L-27.9 -1.5L-29.1 -5.8L-29.5 -10.4L-29.2 -15L-28.2 -19.5L-26.3 -23.9L-23.7 -28L-20.4 -31.7L-16.5 -34.8L-12.1 -37.3L-7.2 -39L-2 -39.9L3.3 -40L8.6 -39.1L13.8 -37.4L18.7 -34.7L23.2 -31.3L27.1 -27.1L30.2 -22.3L32.6 -16.9L34.1 -11.1L34.6 -5.1L34.1 1L32.5 7L30 12.7L26.5 18L22.2 22.7L17 26.6L11.2 29.7L4.9 31.9L-1.7 32.9L-8.5 32.9L-15.3 31.7L-21.9 29.4L-28 26L-33.6 21.6L-38.4 16.3L-42.4 10.2L-45.3 3.4" fill="none" stroke="#22305f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-60 -34H-104M-58 -16H-116M-60 2H-98M-64 20H-112" fill="none" stroke="#22305f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-122 62h244v40h-244Z" fill="#fff"/>
+<path d="M-122 62H122M-122 102H122" fill="none" stroke="#22305f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="91" text-anchor="middle" font-family="Leelawadee UI, Noto Sans Thai, Thonburi, sans-serif" font-weight="700" font-size="25" fill="#22305f">หอยทากด่วน</text>
+</g>
+<path d="M593 20a7 7 0 1 0 14 0a7 7 0 1 0 -14 0ZM588 20H612M600 8V32" fill="none" stroke="#22305f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46 12V28M46 772V788M308 12V28M308 772V788M328 12V28M328 772V788M590 12V28M590 772V788M610 12V28M610 772V788M872 12V28M872 772V788M892 12V28M892 772V788M1154 12V28M1154 772V788M12 43H28M1172 43H1188M12 265H28M1172 265H1188M12 285H28M1172 285H1188M12 507H28M1172 507H1188M12 527H28M1172 527H1188M12 749H28M1172 749H1188" fill="none" stroke="#22305f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect width="1200" height="800" filter="url(#wear)" opacity=".6"/><rect width="1200" height="800" filter="url(#age)" opacity=".34"/>
+<text x="1138" y="786" text-anchor="end" font-family="Georgia, serif" font-size="13" fill="#22305f" opacity="0.4">thira-gallery · 195</text>
+</svg>

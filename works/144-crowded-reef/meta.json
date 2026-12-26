@@ -1,0 +1,10 @@
+{
+  "id": "144",
+  "slug": "144-crowded-reef",
+  "title": "Crowded Reef",
+  "titleTh": "แนวปะการังที่เบียดกัน",
+  "date": "2026-12-25",
+  "series": "Algorithm",
+  "style": "Differential growth",
+  "notes": "Five closed loops that keep getting longer in a space that does not get bigger. New points are added along each line while every point pushes its neighbours away, so the lines buckle into the folds of brain coral, and the colonies stop where they meet. A dashed stroke across each ridge draws the fine ribs of the skeleton."
+}
